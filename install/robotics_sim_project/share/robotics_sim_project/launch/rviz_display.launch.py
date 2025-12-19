@@ -1,0 +1,1 @@
+/home/abdelghafor/ros2_ws/src/robotics_sim_project/launch/rviz_display.launch.py

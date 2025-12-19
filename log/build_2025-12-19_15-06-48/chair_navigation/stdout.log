@@ -1,0 +1,14 @@
+running develop
+running egg_info
+writing chair_navigation.egg-info/PKG-INFO
+writing dependency_links to chair_navigation.egg-info/dependency_links.txt
+writing entry points to chair_navigation.egg-info/entry_points.txt
+writing requirements to chair_navigation.egg-info/requires.txt
+writing top-level names to chair_navigation.egg-info/top_level.txt
+reading manifest file 'chair_navigation.egg-info/SOURCES.txt'
+writing manifest file 'chair_navigation.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/abdelghafor/ros2_ws/install/chair_navigation/lib/python3.10/site-packages/chair-navigation.egg-link (link to .)
+
+Installed /home/abdelghafor/ros2_ws/build/chair_navigation
+running symlink_data

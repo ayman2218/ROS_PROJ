@@ -1,0 +1,21 @@
+[0.023s] Invoking command in '/home/abdelghafor/ros2_ws/build/custom_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation:/home/abdelghafor/ros2_ws/install/simple_params:/home/abdelghafor/ros2_ws/install/robot_actions:/home/abdelghafor/ros2_ws/install/my_first_package:/home/abdelghafor/ros2_ws/install/chair_navigation:/opt/ros/humble /usr/bin/cmake --build /home/abdelghafor/ros2_ws/build/custom_interfaces -- -j16 -l16
+[0.177s] Invoked command in '/home/abdelghafor/ros2_ws/build/custom_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation:/home/abdelghafor/ros2_ws/install/simple_params:/home/abdelghafor/ros2_ws/install/robot_actions:/home/abdelghafor/ros2_ws/install/my_first_package:/home/abdelghafor/ros2_ws/install/chair_navigation:/opt/ros/humble /usr/bin/cmake --build /home/abdelghafor/ros2_ws/build/custom_interfaces -- -j16 -l16
+[0.184s] Invoking command in '/home/abdelghafor/ros2_ws/build/custom_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation:/home/abdelghafor/ros2_ws/install/simple_params:/home/abdelghafor/ros2_ws/install/robot_actions:/home/abdelghafor/ros2_ws/install/my_first_package:/home/abdelghafor/ros2_ws/install/chair_navigation:/opt/ros/humble /usr/bin/cmake --install /home/abdelghafor/ros2_ws/build/custom_interfaces
+[0.189s] -- Install configuration: ""
+[0.191s] -- Execute custom install script
+[0.192s] -- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/custom_interfaces/share/ament_index/resource_index/package_run_dependencies/custom_interfaces
+[0.192s] -- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/custom_interfaces/share/ament_index/resource_index/parent_prefix_path/custom_interfaces
+[0.192s] -- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/custom_interfaces/share/custom_interfaces/environment/ament_prefix_path.sh
+[0.192s] -- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/custom_interfaces/share/custom_interfaces/environment/ament_prefix_path.dsv
+[0.192s] -- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/custom_interfaces/share/custom_interfaces/environment/path.sh
+[0.192s] -- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/custom_interfaces/share/custom_interfaces/environment/path.dsv
+[0.193s] -- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/custom_interfaces/share/custom_interfaces/local_setup.bash
+[0.193s] -- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/custom_interfaces/share/custom_interfaces/local_setup.sh
+[0.193s] -- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/custom_interfaces/share/custom_interfaces/local_setup.zsh
+[0.194s] -- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/custom_interfaces/share/custom_interfaces/local_setup.dsv
+[0.194s] -- Symlinking: /home/abdelghafor/ros2_ws/install/custom_interfaces/share/custom_interfaces/package.dsv
+[0.199s] -- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/custom_interfaces/share/ament_index/resource_index/packages/custom_interfaces
+[0.200s] -- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfacesConfig.cmake
+[0.200s] -- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfacesConfig-version.cmake
+[0.200s] -- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/custom_interfaces/share/custom_interfaces/package.xml
+[0.205s] Invoked command in '/home/abdelghafor/ros2_ws/build/custom_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation:/home/abdelghafor/ros2_ws/install/simple_params:/home/abdelghafor/ros2_ws/install/robot_actions:/home/abdelghafor/ros2_ws/install/my_first_package:/home/abdelghafor/ros2_ws/install/chair_navigation:/opt/ros/humble /usr/bin/cmake --install /home/abdelghafor/ros2_ws/build/custom_interfaces

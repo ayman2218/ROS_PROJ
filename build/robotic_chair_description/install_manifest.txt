@@ -1,0 +1,2 @@
+/home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/urdf/chair.urdf
+/home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/launch/sim.launch.py

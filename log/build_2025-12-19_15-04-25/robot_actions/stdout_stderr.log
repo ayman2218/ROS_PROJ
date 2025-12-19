@@ -1,0 +1,16 @@
+running develop
+running egg_info
+writing robot_actions.egg-info/PKG-INFO
+writing dependency_links to robot_actions.egg-info/dependency_links.txt
+writing entry points to robot_actions.egg-info/entry_points.txt
+writing requirements to robot_actions.egg-info/requires.txt
+writing top-level names to robot_actions.egg-info/top_level.txt
+reading manifest file 'robot_actions.egg-info/SOURCES.txt'
+writing manifest file 'robot_actions.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/abdelghafor/ros2_ws/install/robot_actions/lib/python3.10/site-packages/robot-actions.egg-link (link to .)
+Installing battery_charger script to /home/abdelghafor/ros2_ws/install/robot_actions/lib/robot_actions
+Installing battery_client script to /home/abdelghafor/ros2_ws/install/robot_actions/lib/robot_actions
+
+Installed /home/abdelghafor/ros2_ws/build/robot_actions
+running symlink_data

@@ -1,0 +1,1 @@
+/home/abdelghafor/ros2_ws/build/robotic_chair_description/ament_cmake_core/robotic_chair_descriptionConfig.cmake

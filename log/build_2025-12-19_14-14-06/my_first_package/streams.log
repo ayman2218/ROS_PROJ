@@ -1,0 +1,25 @@
+[0.796s] Invoking command in '/home/abdelghafor/ros2_ws/build/my_first_package': PYTHONPATH=/home/abdelghafor/ros2_ws/build/my_first_package/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abdelghafor/ros2_ws/install/my_first_package/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/abdelghafor/ros2_ws/build/my_first_package/build --no-deps symlink_data
+[0.958s] running develop
+[1.050s] running egg_info
+[1.050s] creating my_first_package.egg-info
+[1.050s] writing my_first_package.egg-info/PKG-INFO
+[1.051s] writing dependency_links to my_first_package.egg-info/dependency_links.txt
+[1.051s] writing entry points to my_first_package.egg-info/entry_points.txt
+[1.051s] writing requirements to my_first_package.egg-info/requires.txt
+[1.051s] writing top-level names to my_first_package.egg-info/top_level.txt
+[1.051s] writing manifest file 'my_first_package.egg-info/SOURCES.txt'
+[1.052s] reading manifest file 'my_first_package.egg-info/SOURCES.txt'
+[1.052s] writing manifest file 'my_first_package.egg-info/SOURCES.txt'
+[1.053s] running build_ext
+[1.053s] Creating /home/abdelghafor/ros2_ws/install/my_first_package/lib/python3.10/site-packages/my-first-package.egg-link (link to .)
+[1.054s] Installing publisher script to /home/abdelghafor/ros2_ws/install/my_first_package/lib/my_first_package
+[1.054s] Installing subscriber script to /home/abdelghafor/ros2_ws/install/my_first_package/lib/my_first_package
+[1.054s] 
+[1.054s] Installed /home/abdelghafor/ros2_ws/build/my_first_package
+[1.054s] running symlink_data
+[1.054s] creating /home/abdelghafor/ros2_ws/install/my_first_package/share/ament_index
+[1.055s] creating /home/abdelghafor/ros2_ws/install/my_first_package/share/ament_index/resource_index
+[1.055s] creating /home/abdelghafor/ros2_ws/install/my_first_package/share/ament_index/resource_index/packages
+[1.055s] symbolically linking /home/abdelghafor/ros2_ws/build/my_first_package/resource/my_first_package -> /home/abdelghafor/ros2_ws/install/my_first_package/share/ament_index/resource_index/packages
+[1.055s] symbolically linking /home/abdelghafor/ros2_ws/build/my_first_package/package.xml -> /home/abdelghafor/ros2_ws/install/my_first_package/share/my_first_package
+[1.110s] Invoked command in '/home/abdelghafor/ros2_ws/build/my_first_package' returned '0': PYTHONPATH=/home/abdelghafor/ros2_ws/build/my_first_package/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abdelghafor/ros2_ws/install/my_first_package/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/abdelghafor/ros2_ws/build/my_first_package/build --no-deps symlink_data

@@ -1,0 +1,23 @@
+[0.792s] Invoking command in '/home/abdelghafor/ros2_ws/build/chair_navigation': PYTHONPATH=/home/abdelghafor/ros2_ws/build/chair_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abdelghafor/ros2_ws/install/chair_navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/abdelghafor/ros2_ws/build/chair_navigation/build --no-deps symlink_data
+[0.965s] running develop
+[1.057s] running egg_info
+[1.058s] creating chair_navigation.egg-info
+[1.058s] writing chair_navigation.egg-info/PKG-INFO
+[1.058s] writing dependency_links to chair_navigation.egg-info/dependency_links.txt
+[1.058s] writing entry points to chair_navigation.egg-info/entry_points.txt
+[1.059s] writing requirements to chair_navigation.egg-info/requires.txt
+[1.059s] writing top-level names to chair_navigation.egg-info/top_level.txt
+[1.059s] writing manifest file 'chair_navigation.egg-info/SOURCES.txt'
+[1.059s] reading manifest file 'chair_navigation.egg-info/SOURCES.txt'
+[1.060s] writing manifest file 'chair_navigation.egg-info/SOURCES.txt'
+[1.062s] running build_ext
+[1.062s] Creating /home/abdelghafor/ros2_ws/install/chair_navigation/lib/python3.10/site-packages/chair-navigation.egg-link (link to .)
+[1.062s] 
+[1.062s] Installed /home/abdelghafor/ros2_ws/build/chair_navigation
+[1.062s] running symlink_data
+[1.062s] creating /home/abdelghafor/ros2_ws/install/chair_navigation/share/ament_index
+[1.062s] creating /home/abdelghafor/ros2_ws/install/chair_navigation/share/ament_index/resource_index
+[1.063s] creating /home/abdelghafor/ros2_ws/install/chair_navigation/share/ament_index/resource_index/packages
+[1.063s] symbolically linking /home/abdelghafor/ros2_ws/build/chair_navigation/resource/chair_navigation -> /home/abdelghafor/ros2_ws/install/chair_navigation/share/ament_index/resource_index/packages
+[1.063s] symbolically linking /home/abdelghafor/ros2_ws/build/chair_navigation/package.xml -> /home/abdelghafor/ros2_ws/install/chair_navigation/share/chair_navigation
+[1.104s] Invoked command in '/home/abdelghafor/ros2_ws/build/chair_navigation' returned '0': PYTHONPATH=/home/abdelghafor/ros2_ws/build/chair_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abdelghafor/ros2_ws/install/chair_navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/abdelghafor/ros2_ws/build/chair_navigation/build --no-deps symlink_data

@@ -1,0 +1,1 @@
+/home/abdelghafor/ros2_ws/src/smart_wheelchair_navigation/setup.py

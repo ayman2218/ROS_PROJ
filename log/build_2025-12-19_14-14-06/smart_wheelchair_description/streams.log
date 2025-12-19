@@ -1,0 +1,43 @@
+[0.348s] Invoking command in '/home/abdelghafor/ros2_ws/build/smart_wheelchair_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abdelghafor/ros2_ws/install/simple_params:/home/abdelghafor/ros2_ws/install/robot_actions:/home/abdelghafor/ros2_ws/install/my_first_package:/opt/ros/humble /usr/bin/cmake /home/abdelghafor/ros2_ws/src/smart_wheelchair_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/abdelghafor/ros2_ws/install/smart_wheelchair_description
+[0.394s] -- The C compiler identification is GNU 11.4.0
+[0.443s] -- The CXX compiler identification is GNU 11.4.0
+[0.449s] -- Detecting C compiler ABI info
+[0.511s] -- Detecting C compiler ABI info - done
+[0.515s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.515s] -- Detecting C compile features
+[0.515s] -- Detecting C compile features - done
+[0.517s] -- Detecting CXX compiler ABI info
+[0.594s] -- Detecting CXX compiler ABI info - done
+[0.598s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.598s] -- Detecting CXX compile features
+[0.599s] -- Detecting CXX compile features - done
+[0.600s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.714s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.770s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.845s] -- Configuring done
+[0.848s] -- Generating done
+[0.849s] -- Build files have been written to: /home/abdelghafor/ros2_ws/build/smart_wheelchair_description
+[0.961s] Invoked command in '/home/abdelghafor/ros2_ws/build/smart_wheelchair_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abdelghafor/ros2_ws/install/simple_params:/home/abdelghafor/ros2_ws/install/robot_actions:/home/abdelghafor/ros2_ws/install/my_first_package:/opt/ros/humble /usr/bin/cmake /home/abdelghafor/ros2_ws/src/smart_wheelchair_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/abdelghafor/ros2_ws/install/smart_wheelchair_description
+[0.963s] Invoking command in '/home/abdelghafor/ros2_ws/build/smart_wheelchair_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abdelghafor/ros2_ws/install/simple_params:/home/abdelghafor/ros2_ws/install/robot_actions:/home/abdelghafor/ros2_ws/install/my_first_package:/opt/ros/humble /usr/bin/cmake --build /home/abdelghafor/ros2_ws/build/smart_wheelchair_description -- -j16 -l16
+[1.006s] Invoked command in '/home/abdelghafor/ros2_ws/build/smart_wheelchair_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abdelghafor/ros2_ws/install/simple_params:/home/abdelghafor/ros2_ws/install/robot_actions:/home/abdelghafor/ros2_ws/install/my_first_package:/opt/ros/humble /usr/bin/cmake --build /home/abdelghafor/ros2_ws/build/smart_wheelchair_description -- -j16 -l16
+[1.007s] Invoking command in '/home/abdelghafor/ros2_ws/build/smart_wheelchair_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abdelghafor/ros2_ws/install/simple_params:/home/abdelghafor/ros2_ws/install/robot_actions:/home/abdelghafor/ros2_ws/install/my_first_package:/opt/ros/humble /usr/bin/cmake --install /home/abdelghafor/ros2_ws/build/smart_wheelchair_description
+[1.016s] -- Install configuration: ""
+[1.016s] -- Execute custom install script
+[1.017s] -- Symlinking: /home/abdelghafor/ros2_ws/install/smart_wheelchair_description/share/smart_wheelchair_description/urdf/wheelchair.urdf
+[1.028s] -- Symlinking: /home/abdelghafor/ros2_ws/install/smart_wheelchair_description/share/smart_wheelchair_description/launch/start_robot.launch.py
+[1.039s] -- Symlinking: /home/abdelghafor/ros2_ws/install/smart_wheelchair_description/share/ament_index/resource_index/package_run_dependencies/smart_wheelchair_description
+[1.053s] -- Symlinking: /home/abdelghafor/ros2_ws/install/smart_wheelchair_description/share/ament_index/resource_index/parent_prefix_path/smart_wheelchair_description
+[1.066s] -- Symlinking: /home/abdelghafor/ros2_ws/install/smart_wheelchair_description/share/smart_wheelchair_description/environment/ament_prefix_path.sh
+[1.074s] -- Symlinking: /home/abdelghafor/ros2_ws/install/smart_wheelchair_description/share/smart_wheelchair_description/environment/ament_prefix_path.dsv
+[1.088s] -- Symlinking: /home/abdelghafor/ros2_ws/install/smart_wheelchair_description/share/smart_wheelchair_description/environment/path.sh
+[1.094s] -- Symlinking: /home/abdelghafor/ros2_ws/install/smart_wheelchair_description/share/smart_wheelchair_description/environment/path.dsv
+[1.102s] -- Symlinking: /home/abdelghafor/ros2_ws/install/smart_wheelchair_description/share/smart_wheelchair_description/local_setup.bash
+[1.113s] -- Symlinking: /home/abdelghafor/ros2_ws/install/smart_wheelchair_description/share/smart_wheelchair_description/local_setup.sh
+[1.119s] -- Symlinking: /home/abdelghafor/ros2_ws/install/smart_wheelchair_description/share/smart_wheelchair_description/local_setup.zsh
+[1.127s] -- Symlinking: /home/abdelghafor/ros2_ws/install/smart_wheelchair_description/share/smart_wheelchair_description/local_setup.dsv
+[1.140s] -- Symlinking: /home/abdelghafor/ros2_ws/install/smart_wheelchair_description/share/smart_wheelchair_description/package.dsv
+[1.147s] -- Symlinking: /home/abdelghafor/ros2_ws/install/smart_wheelchair_description/share/ament_index/resource_index/packages/smart_wheelchair_description
+[1.157s] -- Symlinking: /home/abdelghafor/ros2_ws/install/smart_wheelchair_description/share/smart_wheelchair_description/cmake/smart_wheelchair_descriptionConfig.cmake
+[1.167s] -- Symlinking: /home/abdelghafor/ros2_ws/install/smart_wheelchair_description/share/smart_wheelchair_description/cmake/smart_wheelchair_descriptionConfig-version.cmake
+[1.172s] -- Symlinking: /home/abdelghafor/ros2_ws/install/smart_wheelchair_description/share/smart_wheelchair_description/package.xml
+[1.181s] Invoked command in '/home/abdelghafor/ros2_ws/build/smart_wheelchair_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abdelghafor/ros2_ws/install/simple_params:/home/abdelghafor/ros2_ws/install/robot_actions:/home/abdelghafor/ros2_ws/install/my_first_package:/opt/ros/humble /usr/bin/cmake --install /home/abdelghafor/ros2_ws/build/smart_wheelchair_description

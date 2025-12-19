@@ -1,0 +1,794 @@
+[0.063s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.063s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7358fba4f6d0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7358fba04c10>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7358fba04c10>>, mixin_verb=('build',))
+[0.149s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.149s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.149s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.149s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.149s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.149s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.149s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/abdelghafor/ros2_ws'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['ignore', 'ignore_ament_install']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'ignore'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'ignore_ament_install'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['colcon_pkg']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'colcon_pkg'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['colcon_meta']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'colcon_meta'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['ros']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'ros'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['cmake', 'python']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'cmake'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'python'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['python_setup_py']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'python_setup_py'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extensions ['ignore', 'ignore_ament_install']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extension 'ignore'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extension 'ignore_ament_install'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extensions ['colcon_pkg']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extension 'colcon_pkg'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extensions ['colcon_meta']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extension 'colcon_meta'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extensions ['ros']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extension 'ros'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extensions ['cmake', 'python']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extension 'cmake'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extension 'python'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extensions ['python_setup_py']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extension 'python_setup_py'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description) by extensions ['ignore', 'ignore_ament_install']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description) by extension 'ignore'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description) by extension 'ignore_ament_install'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description) by extensions ['colcon_pkg']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description) by extension 'colcon_pkg'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description) by extensions ['colcon_meta']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description) by extension 'colcon_meta'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description) by extensions ['ros']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description) by extension 'ros'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description) by extensions ['cmake', 'python']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description) by extension 'cmake'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description) by extension 'python'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description) by extensions ['python_setup_py']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description) by extension 'python_setup_py'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description/launch) by extensions ['ignore', 'ignore_ament_install']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description/launch) by extension 'ignore'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description/launch) by extension 'ignore_ament_install'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description/launch) by extensions ['colcon_pkg']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description/launch) by extension 'colcon_pkg'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description/launch) by extensions ['colcon_meta']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description/launch) by extension 'colcon_meta'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description/launch) by extensions ['ros']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description/launch) by extension 'ros'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description/launch) by extensions ['cmake', 'python']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description/launch) by extension 'cmake'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description/launch) by extension 'python'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description/launch) by extensions ['python_setup_py']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description/launch) by extension 'python_setup_py'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description/urdf) by extensions ['ignore', 'ignore_ament_install']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description/urdf) by extension 'ignore'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description/urdf) by extension 'ignore_ament_install'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description/urdf) by extensions ['colcon_pkg']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description/urdf) by extension 'colcon_pkg'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description/urdf) by extensions ['colcon_meta']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description/urdf) by extension 'colcon_meta'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description/urdf) by extensions ['ros']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description/urdf) by extension 'ros'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description/urdf) by extensions ['cmake', 'python']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description/urdf) by extension 'cmake'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description/urdf) by extension 'python'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description/urdf) by extensions ['python_setup_py']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_description/urdf) by extension 'python_setup_py'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation) by extensions ['ignore', 'ignore_ament_install']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation) by extension 'ignore'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation) by extension 'ignore_ament_install'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation) by extensions ['colcon_pkg']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation) by extension 'colcon_pkg'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation) by extensions ['colcon_meta']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation) by extension 'colcon_meta'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation) by extensions ['ros']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation) by extension 'ros'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation) by extensions ['cmake', 'python']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation) by extension 'cmake'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation) by extension 'python'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation) by extensions ['python_setup_py']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation) by extension 'python_setup_py'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/launch) by extensions ['ignore', 'ignore_ament_install']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/launch) by extension 'ignore'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/launch) by extension 'ignore_ament_install'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/launch) by extensions ['colcon_pkg']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/launch) by extension 'colcon_pkg'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/launch) by extensions ['colcon_meta']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/launch) by extension 'colcon_meta'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/launch) by extensions ['ros']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/launch) by extension 'ros'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/launch) by extensions ['cmake', 'python']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/launch) by extension 'cmake'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/launch) by extension 'python'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/launch) by extensions ['python_setup_py']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/launch) by extension 'python_setup_py'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/resource) by extensions ['ignore', 'ignore_ament_install']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/resource) by extension 'ignore'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/resource) by extension 'ignore_ament_install'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/resource) by extensions ['colcon_pkg']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/resource) by extension 'colcon_pkg'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/resource) by extensions ['colcon_meta']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/resource) by extension 'colcon_meta'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/resource) by extensions ['ros']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/resource) by extension 'ros'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/resource) by extensions ['cmake', 'python']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/resource) by extension 'cmake'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/resource) by extension 'python'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/resource) by extensions ['python_setup_py']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/resource) by extension 'python_setup_py'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/smart_wheelchair_navigation) by extensions ['ignore', 'ignore_ament_install']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/smart_wheelchair_navigation) by extension 'ignore'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/smart_wheelchair_navigation) by extension 'ignore_ament_install'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/smart_wheelchair_navigation) by extensions ['colcon_pkg']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/smart_wheelchair_navigation) by extension 'colcon_pkg'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/smart_wheelchair_navigation) by extensions ['colcon_meta']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/smart_wheelchair_navigation) by extension 'colcon_meta'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/smart_wheelchair_navigation) by extensions ['ros']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/smart_wheelchair_navigation) by extension 'ros'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/smart_wheelchair_navigation) by extensions ['cmake', 'python']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/smart_wheelchair_navigation) by extension 'cmake'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/smart_wheelchair_navigation) by extension 'python'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/smart_wheelchair_navigation) by extensions ['python_setup_py']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(smart_wheelchair_navigation/smart_wheelchair_navigation) by extension 'python_setup_py'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/chair_navigation) by extensions ['ignore', 'ignore_ament_install']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/chair_navigation) by extension 'ignore'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/chair_navigation) by extension 'ignore_ament_install'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/chair_navigation) by extensions ['colcon_pkg']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/chair_navigation) by extension 'colcon_pkg'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/chair_navigation) by extensions ['colcon_meta']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/chair_navigation) by extension 'colcon_meta'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/chair_navigation) by extensions ['ros']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/chair_navigation) by extension 'ros'
+[0.160s] DEBUG:colcon.colcon_core.package_identification:Package 'src/chair_navigation' with type 'ros.ament_python' and name 'chair_navigation'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/custom_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/custom_interfaces) by extension 'ignore'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/custom_interfaces) by extension 'ignore_ament_install'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/custom_interfaces) by extensions ['colcon_pkg']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/custom_interfaces) by extension 'colcon_pkg'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/custom_interfaces) by extensions ['colcon_meta']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/custom_interfaces) by extension 'colcon_meta'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/custom_interfaces) by extensions ['ros']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/custom_interfaces) by extension 'ros'
+[0.161s] DEBUG:colcon.colcon_core.package_identification:Package 'src/custom_interfaces' with type 'ros.ament_cmake' and name 'custom_interfaces'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_first_package) by extensions ['ignore', 'ignore_ament_install']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_first_package) by extension 'ignore'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_first_package) by extension 'ignore_ament_install'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_first_package) by extensions ['colcon_pkg']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_first_package) by extension 'colcon_pkg'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_first_package) by extensions ['colcon_meta']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_first_package) by extension 'colcon_meta'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_first_package) by extensions ['ros']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_first_package) by extension 'ros'
+[0.161s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_first_package' with type 'ros.ament_python' and name 'my_first_package'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_actions) by extensions ['ignore', 'ignore_ament_install']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_actions) by extension 'ignore'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_actions) by extension 'ignore_ament_install'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_actions) by extensions ['colcon_pkg']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_actions) by extension 'colcon_pkg'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_actions) by extensions ['colcon_meta']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_actions) by extension 'colcon_meta'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_actions) by extensions ['ros']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_actions) by extension 'ros'
+[0.162s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_actions' with type 'ros.ament_python' and name 'robot_actions'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_chair_description) by extensions ['ignore', 'ignore_ament_install']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_chair_description) by extension 'ignore'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_chair_description) by extension 'ignore_ament_install'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_chair_description) by extensions ['colcon_pkg']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_chair_description) by extension 'colcon_pkg'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_chair_description) by extensions ['colcon_meta']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_chair_description) by extension 'colcon_meta'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_chair_description) by extensions ['ros']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_chair_description) by extension 'ros'
+[0.162s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robotic_chair_description' with type 'ros.ament_cmake' and name 'robotic_chair_description'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotics_sim_project) by extensions ['ignore', 'ignore_ament_install']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotics_sim_project) by extension 'ignore'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotics_sim_project) by extension 'ignore_ament_install'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotics_sim_project) by extensions ['colcon_pkg']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotics_sim_project) by extension 'colcon_pkg'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotics_sim_project) by extensions ['colcon_meta']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotics_sim_project) by extension 'colcon_meta'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotics_sim_project) by extensions ['ros']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotics_sim_project) by extension 'ros'
+[0.163s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robotics_sim_project' with type 'ros.ament_cmake' and name 'robotics_sim_project'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_interfaces) by extension 'ignore'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_interfaces) by extension 'ignore_ament_install'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_interfaces) by extensions ['colcon_pkg']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_interfaces) by extension 'colcon_pkg'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_interfaces) by extensions ['colcon_meta']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_interfaces) by extension 'colcon_meta'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_interfaces) by extensions ['ros']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_interfaces) by extension 'ros'
+[0.163s] DEBUG:colcon.colcon_core.package_identification:Package 'src/simple_interfaces' with type 'ros.ament_cmake' and name 'simple_interfaces'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_params) by extensions ['ignore', 'ignore_ament_install']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_params) by extension 'ignore'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_params) by extension 'ignore_ament_install'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_params) by extensions ['colcon_pkg']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_params) by extension 'colcon_pkg'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_params) by extensions ['colcon_meta']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_params) by extension 'colcon_meta'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_params) by extensions ['ros']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_params) by extension 'ros'
+[0.164s] DEBUG:colcon.colcon_core.package_identification:Package 'src/simple_params' with type 'ros.ament_python' and name 'simple_params'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_wheelchair_description) by extensions ['ignore', 'ignore_ament_install']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_wheelchair_description) by extension 'ignore'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_wheelchair_description) by extension 'ignore_ament_install'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_wheelchair_description) by extensions ['colcon_pkg']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_wheelchair_description) by extension 'colcon_pkg'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_wheelchair_description) by extensions ['colcon_meta']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_wheelchair_description) by extension 'colcon_meta'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_wheelchair_description) by extensions ['ros']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_wheelchair_description) by extension 'ros'
+[0.164s] DEBUG:colcon.colcon_core.package_identification:Package 'src/smart_wheelchair_description' with type 'ros.ament_cmake' and name 'smart_wheelchair_description'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_wheelchair_navigation) by extensions ['ignore', 'ignore_ament_install']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_wheelchair_navigation) by extension 'ignore'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_wheelchair_navigation) by extension 'ignore_ament_install'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_wheelchair_navigation) by extensions ['colcon_pkg']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_wheelchair_navigation) by extension 'colcon_pkg'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_wheelchair_navigation) by extensions ['colcon_meta']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_wheelchair_navigation) by extension 'colcon_meta'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_wheelchair_navigation) by extensions ['ros']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_wheelchair_navigation) by extension 'ros'
+[0.165s] DEBUG:colcon.colcon_core.package_identification:Package 'src/smart_wheelchair_navigation' with type 'ros.ament_python' and name 'smart_wheelchair_navigation'
+[0.165s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.165s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.165s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.165s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.165s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.182s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.182s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.183s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 10 installed packages in /home/abdelghafor/ros2_ws/install
+[0.183s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 0 installed packages in /home/abdelghafor/Desktop/install
+[0.184s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 281 installed packages in /opt/ros/humble
+[0.185s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'chair_navigation' build argument 'cmake_args' from command line to 'None'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'chair_navigation' build argument 'cmake_target' from command line to 'None'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'chair_navigation' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'chair_navigation' build argument 'cmake_clean_cache' from command line to 'False'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'chair_navigation' build argument 'cmake_clean_first' from command line to 'False'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'chair_navigation' build argument 'cmake_force_configure' from command line to 'False'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'chair_navigation' build argument 'ament_cmake_args' from command line to 'None'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'chair_navigation' build argument 'catkin_cmake_args' from command line to 'None'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'chair_navigation' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.204s] DEBUG:colcon.colcon_core.verb:Building package 'chair_navigation' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/abdelghafor/ros2_ws/build/chair_navigation', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/abdelghafor/ros2_ws/install/chair_navigation', 'merge_install': False, 'path': '/home/abdelghafor/ros2_ws/src/chair_navigation', 'symlink_install': True, 'test_result_base': None}
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'custom_interfaces' build argument 'cmake_args' from command line to 'None'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'custom_interfaces' build argument 'cmake_target' from command line to 'None'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'custom_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'custom_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'custom_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'custom_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'custom_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'custom_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'custom_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.205s] DEBUG:colcon.colcon_core.verb:Building package 'custom_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/abdelghafor/ros2_ws/build/custom_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/abdelghafor/ros2_ws/install/custom_interfaces', 'merge_install': False, 'path': '/home/abdelghafor/ros2_ws/src/custom_interfaces', 'symlink_install': True, 'test_result_base': None}
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'my_first_package' build argument 'cmake_args' from command line to 'None'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'my_first_package' build argument 'cmake_target' from command line to 'None'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'my_first_package' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'my_first_package' build argument 'cmake_clean_cache' from command line to 'False'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'my_first_package' build argument 'cmake_clean_first' from command line to 'False'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'my_first_package' build argument 'cmake_force_configure' from command line to 'False'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'my_first_package' build argument 'ament_cmake_args' from command line to 'None'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'my_first_package' build argument 'catkin_cmake_args' from command line to 'None'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'my_first_package' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.205s] DEBUG:colcon.colcon_core.verb:Building package 'my_first_package' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/abdelghafor/ros2_ws/build/my_first_package', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/abdelghafor/ros2_ws/install/my_first_package', 'merge_install': False, 'path': '/home/abdelghafor/ros2_ws/src/my_first_package', 'symlink_install': True, 'test_result_base': None}
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'robotic_chair_description' build argument 'cmake_args' from command line to 'None'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'robotic_chair_description' build argument 'cmake_target' from command line to 'None'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'robotic_chair_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'robotic_chair_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'robotic_chair_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'robotic_chair_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'robotic_chair_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'robotic_chair_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'robotic_chair_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.205s] DEBUG:colcon.colcon_core.verb:Building package 'robotic_chair_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/abdelghafor/ros2_ws/build/robotic_chair_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/abdelghafor/ros2_ws/install/robotic_chair_description', 'merge_install': False, 'path': '/home/abdelghafor/ros2_ws/src/robotic_chair_description', 'symlink_install': True, 'test_result_base': None}
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'robotics_sim_project' build argument 'cmake_args' from command line to 'None'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'robotics_sim_project' build argument 'cmake_target' from command line to 'None'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'robotics_sim_project' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'robotics_sim_project' build argument 'cmake_clean_cache' from command line to 'False'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'robotics_sim_project' build argument 'cmake_clean_first' from command line to 'False'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'robotics_sim_project' build argument 'cmake_force_configure' from command line to 'False'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'robotics_sim_project' build argument 'ament_cmake_args' from command line to 'None'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'robotics_sim_project' build argument 'catkin_cmake_args' from command line to 'None'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'robotics_sim_project' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.205s] DEBUG:colcon.colcon_core.verb:Building package 'robotics_sim_project' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/abdelghafor/ros2_ws/build/robotics_sim_project', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/abdelghafor/ros2_ws/install/robotics_sim_project', 'merge_install': False, 'path': '/home/abdelghafor/ros2_ws/src/robotics_sim_project', 'symlink_install': True, 'test_result_base': None}
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'simple_interfaces' build argument 'cmake_args' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'simple_interfaces' build argument 'cmake_target' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'simple_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'simple_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'simple_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'simple_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'simple_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'simple_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'simple_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.206s] DEBUG:colcon.colcon_core.verb:Building package 'simple_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/abdelghafor/ros2_ws/build/simple_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/abdelghafor/ros2_ws/install/simple_interfaces', 'merge_install': False, 'path': '/home/abdelghafor/ros2_ws/src/simple_interfaces', 'symlink_install': True, 'test_result_base': None}
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'smart_wheelchair_description' build argument 'cmake_args' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'smart_wheelchair_description' build argument 'cmake_target' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'smart_wheelchair_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'smart_wheelchair_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'smart_wheelchair_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'smart_wheelchair_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'smart_wheelchair_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'smart_wheelchair_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'smart_wheelchair_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.206s] DEBUG:colcon.colcon_core.verb:Building package 'smart_wheelchair_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/abdelghafor/ros2_ws/build/smart_wheelchair_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/abdelghafor/ros2_ws/install/smart_wheelchair_description', 'merge_install': False, 'path': '/home/abdelghafor/ros2_ws/src/smart_wheelchair_description', 'symlink_install': True, 'test_result_base': None}
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'smart_wheelchair_navigation' build argument 'cmake_args' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'smart_wheelchair_navigation' build argument 'cmake_target' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'smart_wheelchair_navigation' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'smart_wheelchair_navigation' build argument 'cmake_clean_cache' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'smart_wheelchair_navigation' build argument 'cmake_clean_first' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'smart_wheelchair_navigation' build argument 'cmake_force_configure' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'smart_wheelchair_navigation' build argument 'ament_cmake_args' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'smart_wheelchair_navigation' build argument 'catkin_cmake_args' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'smart_wheelchair_navigation' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.206s] DEBUG:colcon.colcon_core.verb:Building package 'smart_wheelchair_navigation' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/abdelghafor/ros2_ws/build/smart_wheelchair_navigation', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation', 'merge_install': False, 'path': '/home/abdelghafor/ros2_ws/src/smart_wheelchair_navigation', 'symlink_install': True, 'test_result_base': None}
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'robot_actions' build argument 'cmake_args' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'robot_actions' build argument 'cmake_target' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'robot_actions' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'robot_actions' build argument 'cmake_clean_cache' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'robot_actions' build argument 'cmake_clean_first' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'robot_actions' build argument 'cmake_force_configure' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'robot_actions' build argument 'ament_cmake_args' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'robot_actions' build argument 'catkin_cmake_args' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'robot_actions' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.206s] DEBUG:colcon.colcon_core.verb:Building package 'robot_actions' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/abdelghafor/ros2_ws/build/robot_actions', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/abdelghafor/ros2_ws/install/robot_actions', 'merge_install': False, 'path': '/home/abdelghafor/ros2_ws/src/robot_actions', 'symlink_install': True, 'test_result_base': None}
+[0.207s] Level 5:colcon.colcon_core.verb:set package 'simple_params' build argument 'cmake_args' from command line to 'None'
+[0.207s] Level 5:colcon.colcon_core.verb:set package 'simple_params' build argument 'cmake_target' from command line to 'None'
+[0.207s] Level 5:colcon.colcon_core.verb:set package 'simple_params' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.207s] Level 5:colcon.colcon_core.verb:set package 'simple_params' build argument 'cmake_clean_cache' from command line to 'False'
+[0.207s] Level 5:colcon.colcon_core.verb:set package 'simple_params' build argument 'cmake_clean_first' from command line to 'False'
+[0.207s] Level 5:colcon.colcon_core.verb:set package 'simple_params' build argument 'cmake_force_configure' from command line to 'False'
+[0.207s] Level 5:colcon.colcon_core.verb:set package 'simple_params' build argument 'ament_cmake_args' from command line to 'None'
+[0.207s] Level 5:colcon.colcon_core.verb:set package 'simple_params' build argument 'catkin_cmake_args' from command line to 'None'
+[0.207s] Level 5:colcon.colcon_core.verb:set package 'simple_params' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.207s] DEBUG:colcon.colcon_core.verb:Building package 'simple_params' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/abdelghafor/ros2_ws/build/simple_params', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/abdelghafor/ros2_ws/install/simple_params', 'merge_install': False, 'path': '/home/abdelghafor/ros2_ws/src/simple_params', 'symlink_install': True, 'test_result_base': None}
+[0.207s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.207s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.208s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/abdelghafor/ros2_ws/src/custom_interfaces' with build type 'ament_cmake'
+[0.208s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/abdelghafor/ros2_ws/src/custom_interfaces'
+[0.209s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.209s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.209s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.212s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/abdelghafor/ros2_ws/src/simple_interfaces' with build type 'ament_cmake'
+[0.212s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/abdelghafor/ros2_ws/src/simple_interfaces'
+[0.212s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.212s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.215s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/abdelghafor/ros2_ws/src/chair_navigation' with build type 'ament_python'
+[0.215s] Level 1:colcon.colcon_core.shell:create_environment_hook('chair_navigation', 'ament_prefix_path')
+[0.215s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/chair_navigation/share/chair_navigation/hook/ament_prefix_path.ps1'
+[0.215s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abdelghafor/ros2_ws/install/chair_navigation/share/chair_navigation/hook/ament_prefix_path.dsv'
+[0.216s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/chair_navigation/share/chair_navigation/hook/ament_prefix_path.sh'
+[0.216s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.216s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.218s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/abdelghafor/ros2_ws/src/my_first_package' with build type 'ament_python'
+[0.218s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_first_package', 'ament_prefix_path')
+[0.218s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/my_first_package/share/my_first_package/hook/ament_prefix_path.ps1'
+[0.219s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abdelghafor/ros2_ws/install/my_first_package/share/my_first_package/hook/ament_prefix_path.dsv'
+[0.219s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/my_first_package/share/my_first_package/hook/ament_prefix_path.sh'
+[0.219s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.220s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.222s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/abdelghafor/ros2_ws/src/robotic_chair_description' with build type 'ament_cmake'
+[0.222s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/abdelghafor/ros2_ws/src/robotic_chair_description'
+[0.222s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.222s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.224s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/abdelghafor/ros2_ws/src/robotics_sim_project' with build type 'ament_cmake'
+[0.225s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/abdelghafor/ros2_ws/src/robotics_sim_project'
+[0.225s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.225s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.228s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/abdelghafor/ros2_ws/src/smart_wheelchair_description' with build type 'ament_cmake'
+[0.228s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/abdelghafor/ros2_ws/src/smart_wheelchair_description'
+[0.228s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.228s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.231s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/abdelghafor/ros2_ws/src/smart_wheelchair_navigation' with build type 'ament_python'
+[0.231s] Level 1:colcon.colcon_core.shell:create_environment_hook('smart_wheelchair_navigation', 'ament_prefix_path')
+[0.231s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation/share/smart_wheelchair_navigation/hook/ament_prefix_path.ps1'
+[0.232s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation/share/smart_wheelchair_navigation/hook/ament_prefix_path.dsv'
+[0.232s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation/share/smart_wheelchair_navigation/hook/ament_prefix_path.sh'
+[0.233s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.233s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.240s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/abdelghafor/ros2_ws/build/custom_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation:/home/abdelghafor/ros2_ws/install/simple_params:/home/abdelghafor/ros2_ws/install/robot_actions:/home/abdelghafor/ros2_ws/install/my_first_package:/home/abdelghafor/ros2_ws/install/chair_navigation:/opt/ros/humble /usr/bin/cmake --build /home/abdelghafor/ros2_ws/build/custom_interfaces -- -j16 -l16
+[0.242s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/abdelghafor/ros2_ws/build/simple_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation:/home/abdelghafor/ros2_ws/install/simple_params:/home/abdelghafor/ros2_ws/install/robot_actions:/home/abdelghafor/ros2_ws/install/my_first_package:/home/abdelghafor/ros2_ws/install/chair_navigation:/opt/ros/humble /usr/bin/cmake --build /home/abdelghafor/ros2_ws/build/simple_interfaces -- -j16 -l16
+[0.381s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/abdelghafor/ros2_ws/src/chair_navigation'
+[0.381s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.381s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.517s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/abdelghafor/ros2_ws/src/my_first_package'
+[0.517s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.517s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.522s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/abdelghafor/ros2_ws/build/robotic_chair_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation:/home/abdelghafor/ros2_ws/install/simple_params:/home/abdelghafor/ros2_ws/install/robot_actions:/home/abdelghafor/ros2_ws/install/my_first_package:/home/abdelghafor/ros2_ws/install/chair_navigation:/opt/ros/humble /usr/bin/cmake --build /home/abdelghafor/ros2_ws/build/robotic_chair_description -- -j16 -l16
+[0.523s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/abdelghafor/ros2_ws/build/robotics_sim_project': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation:/home/abdelghafor/ros2_ws/install/simple_params:/home/abdelghafor/ros2_ws/install/robot_actions:/home/abdelghafor/ros2_ws/install/my_first_package:/home/abdelghafor/ros2_ws/install/chair_navigation:/opt/ros/humble /usr/bin/cmake --build /home/abdelghafor/ros2_ws/build/robotics_sim_project -- -j16 -l16
+[0.525s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/abdelghafor/ros2_ws/build/smart_wheelchair_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation:/home/abdelghafor/ros2_ws/install/simple_params:/home/abdelghafor/ros2_ws/install/robot_actions:/home/abdelghafor/ros2_ws/install/my_first_package:/home/abdelghafor/ros2_ws/install/chair_navigation:/opt/ros/humble /usr/bin/cmake --build /home/abdelghafor/ros2_ws/build/smart_wheelchair_description -- -j16 -l16
+[0.670s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/abdelghafor/ros2_ws/src/smart_wheelchair_navigation'
+[0.670s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.670s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.673s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/abdelghafor/ros2_ws/build/custom_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation:/home/abdelghafor/ros2_ws/install/simple_params:/home/abdelghafor/ros2_ws/install/robot_actions:/home/abdelghafor/ros2_ws/install/my_first_package:/home/abdelghafor/ros2_ws/install/chair_navigation:/opt/ros/humble /usr/bin/cmake --build /home/abdelghafor/ros2_ws/build/custom_interfaces -- -j16 -l16
+[0.680s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/abdelghafor/ros2_ws/build/custom_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation:/home/abdelghafor/ros2_ws/install/simple_params:/home/abdelghafor/ros2_ws/install/robot_actions:/home/abdelghafor/ros2_ws/install/my_first_package:/home/abdelghafor/ros2_ws/install/chair_navigation:/opt/ros/humble /usr/bin/cmake --install /home/abdelghafor/ros2_ws/build/custom_interfaces
+[0.681s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/abdelghafor/ros2_ws/build/simple_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation:/home/abdelghafor/ros2_ws/install/simple_params:/home/abdelghafor/ros2_ws/install/robot_actions:/home/abdelghafor/ros2_ws/install/my_first_package:/home/abdelghafor/ros2_ws/install/chair_navigation:/opt/ros/humble /usr/bin/cmake --build /home/abdelghafor/ros2_ws/build/simple_interfaces -- -j16 -l16
+[0.682s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/abdelghafor/ros2_ws/build/simple_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation:/home/abdelghafor/ros2_ws/install/simple_params:/home/abdelghafor/ros2_ws/install/robot_actions:/home/abdelghafor/ros2_ws/install/my_first_package:/home/abdelghafor/ros2_ws/install/chair_navigation:/opt/ros/humble /usr/bin/cmake --install /home/abdelghafor/ros2_ws/build/simple_interfaces
+[0.692s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/abdelghafor/ros2_ws/build/robotics_sim_project' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation:/home/abdelghafor/ros2_ws/install/simple_params:/home/abdelghafor/ros2_ws/install/robot_actions:/home/abdelghafor/ros2_ws/install/my_first_package:/home/abdelghafor/ros2_ws/install/chair_navigation:/opt/ros/humble /usr/bin/cmake --build /home/abdelghafor/ros2_ws/build/robotics_sim_project -- -j16 -l16
+[0.694s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/abdelghafor/ros2_ws/build/robotics_sim_project': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation:/home/abdelghafor/ros2_ws/install/simple_params:/home/abdelghafor/ros2_ws/install/robot_actions:/home/abdelghafor/ros2_ws/install/my_first_package:/home/abdelghafor/ros2_ws/install/chair_navigation:/opt/ros/humble /usr/bin/cmake --install /home/abdelghafor/ros2_ws/build/robotics_sim_project
+[0.701s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/abdelghafor/ros2_ws/build/smart_wheelchair_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation:/home/abdelghafor/ros2_ws/install/simple_params:/home/abdelghafor/ros2_ws/install/robot_actions:/home/abdelghafor/ros2_ws/install/my_first_package:/home/abdelghafor/ros2_ws/install/chair_navigation:/opt/ros/humble /usr/bin/cmake --build /home/abdelghafor/ros2_ws/build/smart_wheelchair_description -- -j16 -l16
+[0.703s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/abdelghafor/ros2_ws/build/smart_wheelchair_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation:/home/abdelghafor/ros2_ws/install/simple_params:/home/abdelghafor/ros2_ws/install/robot_actions:/home/abdelghafor/ros2_ws/install/my_first_package:/home/abdelghafor/ros2_ws/install/chair_navigation:/opt/ros/humble /usr/bin/cmake --install /home/abdelghafor/ros2_ws/build/smart_wheelchair_description
+[0.704s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/abdelghafor/ros2_ws/build/robotic_chair_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation:/home/abdelghafor/ros2_ws/install/simple_params:/home/abdelghafor/ros2_ws/install/robot_actions:/home/abdelghafor/ros2_ws/install/my_first_package:/home/abdelghafor/ros2_ws/install/chair_navigation:/opt/ros/humble /usr/bin/cmake --build /home/abdelghafor/ros2_ws/build/robotic_chair_description -- -j16 -l16
+[0.706s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(custom_interfaces)
+[0.709s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/abdelghafor/ros2_ws/build/robotic_chair_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation:/home/abdelghafor/ros2_ws/install/simple_params:/home/abdelghafor/ros2_ws/install/robot_actions:/home/abdelghafor/ros2_ws/install/my_first_package:/home/abdelghafor/ros2_ws/install/chair_navigation:/opt/ros/humble /usr/bin/cmake --install /home/abdelghafor/ros2_ws/build/robotic_chair_description
+[0.716s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/abdelghafor/ros2_ws/build/custom_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation:/home/abdelghafor/ros2_ws/install/simple_params:/home/abdelghafor/ros2_ws/install/robot_actions:/home/abdelghafor/ros2_ws/install/my_first_package:/home/abdelghafor/ros2_ws/install/chair_navigation:/opt/ros/humble /usr/bin/cmake --install /home/abdelghafor/ros2_ws/build/custom_interfaces
+[0.717s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/custom_interfaces' for CMake module files
+[0.717s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/custom_interfaces' for CMake config files
+[0.717s] Level 1:colcon.colcon_core.shell:create_environment_hook('custom_interfaces', 'cmake_prefix_path')
+[0.717s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/custom_interfaces/share/custom_interfaces/hook/cmake_prefix_path.ps1'
+[0.718s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abdelghafor/ros2_ws/install/custom_interfaces/share/custom_interfaces/hook/cmake_prefix_path.dsv'
+[0.718s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/custom_interfaces/share/custom_interfaces/hook/cmake_prefix_path.sh'
+[0.718s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/custom_interfaces/bin'
+[0.718s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/custom_interfaces/lib/pkgconfig/custom_interfaces.pc'
+[0.719s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/custom_interfaces/lib/python3.10/site-packages'
+[0.719s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/custom_interfaces/bin'
+[0.719s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/custom_interfaces/share/custom_interfaces/package.ps1'
+[0.719s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/abdelghafor/ros2_ws/install/custom_interfaces/share/custom_interfaces/package.dsv'
+[0.720s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/custom_interfaces/share/custom_interfaces/package.sh'
+[0.720s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/custom_interfaces/share/custom_interfaces/package.bash'
+[0.720s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/custom_interfaces/share/custom_interfaces/package.zsh'
+[0.721s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/abdelghafor/ros2_ws/install/custom_interfaces/share/colcon-core/packages/custom_interfaces)
+[0.721s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(custom_interfaces)
+[0.721s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/custom_interfaces' for CMake module files
+[0.721s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/custom_interfaces' for CMake config files
+[0.721s] Level 1:colcon.colcon_core.shell:create_environment_hook('custom_interfaces', 'cmake_prefix_path')
+[0.722s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/custom_interfaces/share/custom_interfaces/hook/cmake_prefix_path.ps1'
+[0.722s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abdelghafor/ros2_ws/install/custom_interfaces/share/custom_interfaces/hook/cmake_prefix_path.dsv'
+[0.722s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/custom_interfaces/share/custom_interfaces/hook/cmake_prefix_path.sh'
+[0.723s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/custom_interfaces/bin'
+[0.723s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/custom_interfaces/lib/pkgconfig/custom_interfaces.pc'
+[0.723s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/custom_interfaces/lib/python3.10/site-packages'
+[0.723s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/custom_interfaces/bin'
+[0.723s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/custom_interfaces/share/custom_interfaces/package.ps1'
+[0.723s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/abdelghafor/ros2_ws/install/custom_interfaces/share/custom_interfaces/package.dsv'
+[0.724s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/custom_interfaces/share/custom_interfaces/package.sh'
+[0.724s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/custom_interfaces/share/custom_interfaces/package.bash'
+[0.724s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/custom_interfaces/share/custom_interfaces/package.zsh'
+[0.725s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/abdelghafor/ros2_ws/install/custom_interfaces/share/colcon-core/packages/custom_interfaces)
+[0.727s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/abdelghafor/ros2_ws/src/robot_actions' with build type 'ament_python'
+[0.727s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_actions', 'ament_prefix_path')
+[0.727s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/robot_actions/share/robot_actions/hook/ament_prefix_path.ps1'
+[0.728s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abdelghafor/ros2_ws/install/robot_actions/share/robot_actions/hook/ament_prefix_path.dsv'
+[0.728s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/robot_actions/share/robot_actions/hook/ament_prefix_path.sh'
+[0.728s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.729s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.731s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robotics_sim_project)
+[0.731s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/robotics_sim_project' for CMake module files
+[0.732s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/abdelghafor/ros2_ws/build/robotics_sim_project' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation:/home/abdelghafor/ros2_ws/install/simple_params:/home/abdelghafor/ros2_ws/install/robot_actions:/home/abdelghafor/ros2_ws/install/my_first_package:/home/abdelghafor/ros2_ws/install/chair_navigation:/opt/ros/humble /usr/bin/cmake --install /home/abdelghafor/ros2_ws/build/robotics_sim_project
+[0.732s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/robotics_sim_project' for CMake config files
+[0.732s] Level 1:colcon.colcon_core.shell:create_environment_hook('robotics_sim_project', 'cmake_prefix_path')
+[0.732s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/robotics_sim_project/share/robotics_sim_project/hook/cmake_prefix_path.ps1'
+[0.733s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abdelghafor/ros2_ws/install/robotics_sim_project/share/robotics_sim_project/hook/cmake_prefix_path.dsv'
+[0.733s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/robotics_sim_project/share/robotics_sim_project/hook/cmake_prefix_path.sh'
+[0.733s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/robotics_sim_project/bin'
+[0.733s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/robotics_sim_project/lib/pkgconfig/robotics_sim_project.pc'
+[0.733s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/robotics_sim_project/lib/python3.10/site-packages'
+[0.734s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/robotics_sim_project/bin'
+[0.734s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/robotics_sim_project/share/robotics_sim_project/package.ps1'
+[0.734s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/abdelghafor/ros2_ws/install/robotics_sim_project/share/robotics_sim_project/package.dsv'
+[0.734s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/robotics_sim_project/share/robotics_sim_project/package.sh'
+[0.734s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/robotics_sim_project/share/robotics_sim_project/package.bash'
+[0.735s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/robotics_sim_project/share/robotics_sim_project/package.zsh'
+[0.735s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/abdelghafor/ros2_ws/install/robotics_sim_project/share/colcon-core/packages/robotics_sim_project)
+[0.735s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robotics_sim_project)
+[0.735s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/robotics_sim_project' for CMake module files
+[0.736s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/robotics_sim_project' for CMake config files
+[0.736s] Level 1:colcon.colcon_core.shell:create_environment_hook('robotics_sim_project', 'cmake_prefix_path')
+[0.736s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/robotics_sim_project/share/robotics_sim_project/hook/cmake_prefix_path.ps1'
+[0.736s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abdelghafor/ros2_ws/install/robotics_sim_project/share/robotics_sim_project/hook/cmake_prefix_path.dsv'
+[0.736s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/robotics_sim_project/share/robotics_sim_project/hook/cmake_prefix_path.sh'
+[0.737s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/robotics_sim_project/bin'
+[0.737s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/robotics_sim_project/lib/pkgconfig/robotics_sim_project.pc'
+[0.737s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/robotics_sim_project/lib/python3.10/site-packages'
+[0.737s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/robotics_sim_project/bin'
+[0.737s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/robotics_sim_project/share/robotics_sim_project/package.ps1'
+[0.737s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/abdelghafor/ros2_ws/install/robotics_sim_project/share/robotics_sim_project/package.dsv'
+[0.738s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/robotics_sim_project/share/robotics_sim_project/package.sh'
+[0.738s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/robotics_sim_project/share/robotics_sim_project/package.bash'
+[0.738s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/robotics_sim_project/share/robotics_sim_project/package.zsh'
+[0.739s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/abdelghafor/ros2_ws/install/robotics_sim_project/share/colcon-core/packages/robotics_sim_project)
+[0.740s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(smart_wheelchair_description)
+[0.740s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/smart_wheelchair_description' for CMake module files
+[0.741s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/abdelghafor/ros2_ws/build/smart_wheelchair_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation:/home/abdelghafor/ros2_ws/install/simple_params:/home/abdelghafor/ros2_ws/install/robot_actions:/home/abdelghafor/ros2_ws/install/my_first_package:/home/abdelghafor/ros2_ws/install/chair_navigation:/opt/ros/humble /usr/bin/cmake --install /home/abdelghafor/ros2_ws/build/smart_wheelchair_description
+[0.741s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/smart_wheelchair_description' for CMake config files
+[0.741s] Level 1:colcon.colcon_core.shell:create_environment_hook('smart_wheelchair_description', 'cmake_prefix_path')
+[0.741s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/smart_wheelchair_description/share/smart_wheelchair_description/hook/cmake_prefix_path.ps1'
+[0.742s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abdelghafor/ros2_ws/install/smart_wheelchair_description/share/smart_wheelchair_description/hook/cmake_prefix_path.dsv'
+[0.742s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/smart_wheelchair_description/share/smart_wheelchair_description/hook/cmake_prefix_path.sh'
+[0.742s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/smart_wheelchair_description/bin'
+[0.742s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/smart_wheelchair_description/lib/pkgconfig/smart_wheelchair_description.pc'
+[0.742s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/smart_wheelchair_description/lib/python3.10/site-packages'
+[0.742s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/smart_wheelchair_description/bin'
+[0.743s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/smart_wheelchair_description/share/smart_wheelchair_description/package.ps1'
+[0.743s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/abdelghafor/ros2_ws/install/smart_wheelchair_description/share/smart_wheelchair_description/package.dsv'
+[0.743s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/smart_wheelchair_description/share/smart_wheelchair_description/package.sh'
+[0.743s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/smart_wheelchair_description/share/smart_wheelchair_description/package.bash'
+[0.744s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/smart_wheelchair_description/share/smart_wheelchair_description/package.zsh'
+[0.744s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/abdelghafor/ros2_ws/install/smart_wheelchair_description/share/colcon-core/packages/smart_wheelchair_description)
+[0.744s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(smart_wheelchair_description)
+[0.744s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/smart_wheelchair_description' for CMake module files
+[0.744s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/smart_wheelchair_description' for CMake config files
+[0.745s] Level 1:colcon.colcon_core.shell:create_environment_hook('smart_wheelchair_description', 'cmake_prefix_path')
+[0.745s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/smart_wheelchair_description/share/smart_wheelchair_description/hook/cmake_prefix_path.ps1'
+[0.745s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abdelghafor/ros2_ws/install/smart_wheelchair_description/share/smart_wheelchair_description/hook/cmake_prefix_path.dsv'
+[0.745s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/smart_wheelchair_description/share/smart_wheelchair_description/hook/cmake_prefix_path.sh'
+[0.745s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/smart_wheelchair_description/bin'
+[0.745s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/smart_wheelchair_description/lib/pkgconfig/smart_wheelchair_description.pc'
+[0.746s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/smart_wheelchair_description/lib/python3.10/site-packages'
+[0.746s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/smart_wheelchair_description/bin'
+[0.746s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/smart_wheelchair_description/share/smart_wheelchair_description/package.ps1'
+[0.746s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/abdelghafor/ros2_ws/install/smart_wheelchair_description/share/smart_wheelchair_description/package.dsv'
+[0.746s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/smart_wheelchair_description/share/smart_wheelchair_description/package.sh'
+[0.747s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/smart_wheelchair_description/share/smart_wheelchair_description/package.bash'
+[0.747s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/smart_wheelchair_description/share/smart_wheelchair_description/package.zsh'
+[0.747s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/abdelghafor/ros2_ws/install/smart_wheelchair_description/share/colcon-core/packages/smart_wheelchair_description)
+[0.748s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robotic_chair_description)
+[0.748s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/robotic_chair_description' for CMake module files
+[0.748s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/abdelghafor/ros2_ws/build/robotic_chair_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation:/home/abdelghafor/ros2_ws/install/simple_params:/home/abdelghafor/ros2_ws/install/robot_actions:/home/abdelghafor/ros2_ws/install/my_first_package:/home/abdelghafor/ros2_ws/install/chair_navigation:/opt/ros/humble /usr/bin/cmake --install /home/abdelghafor/ros2_ws/build/robotic_chair_description
+[0.749s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/robotic_chair_description' for CMake config files
+[0.749s] Level 1:colcon.colcon_core.shell:create_environment_hook('robotic_chair_description', 'cmake_prefix_path')
+[0.749s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/hook/cmake_prefix_path.ps1'
+[0.749s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/hook/cmake_prefix_path.dsv'
+[0.749s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/hook/cmake_prefix_path.sh'
+[0.750s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/robotic_chair_description/bin'
+[0.750s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/robotic_chair_description/lib/pkgconfig/robotic_chair_description.pc'
+[0.750s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/robotic_chair_description/lib/python3.10/site-packages'
+[0.750s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/robotic_chair_description/bin'
+[0.750s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/package.ps1'
+[0.750s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/package.dsv'
+[0.751s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/package.sh'
+[0.751s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/package.bash'
+[0.751s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/package.zsh'
+[0.751s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/abdelghafor/ros2_ws/install/robotic_chair_description/share/colcon-core/packages/robotic_chair_description)
+[0.752s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robotic_chair_description)
+[0.752s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/robotic_chair_description' for CMake module files
+[0.752s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/robotic_chair_description' for CMake config files
+[0.752s] Level 1:colcon.colcon_core.shell:create_environment_hook('robotic_chair_description', 'cmake_prefix_path')
+[0.752s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/hook/cmake_prefix_path.ps1'
+[0.753s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/hook/cmake_prefix_path.dsv'
+[0.753s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/hook/cmake_prefix_path.sh'
+[0.754s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/robotic_chair_description/bin'
+[0.754s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/robotic_chair_description/lib/pkgconfig/robotic_chair_description.pc'
+[0.754s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/robotic_chair_description/lib/python3.10/site-packages'
+[0.754s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/robotic_chair_description/bin'
+[0.754s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/package.ps1'
+[0.754s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/package.dsv'
+[0.755s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/package.sh'
+[0.755s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/package.bash'
+[0.755s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/package.zsh'
+[0.756s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/abdelghafor/ros2_ws/install/robotic_chair_description/share/colcon-core/packages/robotic_chair_description)
+[0.756s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(simple_interfaces)
+[0.756s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/simple_interfaces' for CMake module files
+[0.757s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/abdelghafor/ros2_ws/build/simple_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation:/home/abdelghafor/ros2_ws/install/simple_params:/home/abdelghafor/ros2_ws/install/robot_actions:/home/abdelghafor/ros2_ws/install/my_first_package:/home/abdelghafor/ros2_ws/install/chair_navigation:/opt/ros/humble /usr/bin/cmake --install /home/abdelghafor/ros2_ws/build/simple_interfaces
+[0.757s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/simple_interfaces' for CMake config files
+[0.758s] Level 1:colcon.colcon_core.shell:create_environment_hook('simple_interfaces', 'cmake_prefix_path')
+[0.758s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/simple_interfaces/share/simple_interfaces/hook/cmake_prefix_path.ps1'
+[0.758s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abdelghafor/ros2_ws/install/simple_interfaces/share/simple_interfaces/hook/cmake_prefix_path.dsv'
+[0.758s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/simple_interfaces/share/simple_interfaces/hook/cmake_prefix_path.sh'
+[0.759s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/simple_interfaces/lib'
+[0.759s] Level 1:colcon.colcon_core.shell:create_environment_hook('simple_interfaces', 'ld_library_path_lib')
+[0.759s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/simple_interfaces/share/simple_interfaces/hook/ld_library_path_lib.ps1'
+[0.759s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abdelghafor/ros2_ws/install/simple_interfaces/share/simple_interfaces/hook/ld_library_path_lib.dsv'
+[0.760s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/simple_interfaces/share/simple_interfaces/hook/ld_library_path_lib.sh'
+[0.760s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/simple_interfaces/bin'
+[0.760s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/simple_interfaces/lib/pkgconfig/simple_interfaces.pc'
+[0.760s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/simple_interfaces/lib/python3.10/site-packages'
+[0.760s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/simple_interfaces/bin'
+[0.760s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/simple_interfaces/share/simple_interfaces/package.ps1'
+[0.761s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/abdelghafor/ros2_ws/install/simple_interfaces/share/simple_interfaces/package.dsv'
+[0.761s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/simple_interfaces/share/simple_interfaces/package.sh'
+[0.761s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/simple_interfaces/share/simple_interfaces/package.bash'
+[0.761s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/simple_interfaces/share/simple_interfaces/package.zsh'
+[0.761s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/abdelghafor/ros2_ws/install/simple_interfaces/share/colcon-core/packages/simple_interfaces)
+[0.762s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(simple_interfaces)
+[0.762s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/simple_interfaces' for CMake module files
+[0.762s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/simple_interfaces' for CMake config files
+[0.763s] Level 1:colcon.colcon_core.shell:create_environment_hook('simple_interfaces', 'cmake_prefix_path')
+[0.763s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/simple_interfaces/share/simple_interfaces/hook/cmake_prefix_path.ps1'
+[0.763s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abdelghafor/ros2_ws/install/simple_interfaces/share/simple_interfaces/hook/cmake_prefix_path.dsv'
+[0.763s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/simple_interfaces/share/simple_interfaces/hook/cmake_prefix_path.sh'
+[0.764s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/simple_interfaces/lib'
+[0.764s] Level 1:colcon.colcon_core.shell:create_environment_hook('simple_interfaces', 'ld_library_path_lib')
+[0.764s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/simple_interfaces/share/simple_interfaces/hook/ld_library_path_lib.ps1'
+[0.764s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abdelghafor/ros2_ws/install/simple_interfaces/share/simple_interfaces/hook/ld_library_path_lib.dsv'
+[0.765s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/simple_interfaces/share/simple_interfaces/hook/ld_library_path_lib.sh'
+[0.765s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/simple_interfaces/bin'
+[0.765s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/simple_interfaces/lib/pkgconfig/simple_interfaces.pc'
+[0.765s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/simple_interfaces/lib/python3.10/site-packages'
+[0.765s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/simple_interfaces/bin'
+[0.765s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/simple_interfaces/share/simple_interfaces/package.ps1'
+[0.766s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/abdelghafor/ros2_ws/install/simple_interfaces/share/simple_interfaces/package.dsv'
+[0.766s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/simple_interfaces/share/simple_interfaces/package.sh'
+[0.766s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/simple_interfaces/share/simple_interfaces/package.bash'
+[0.766s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/simple_interfaces/share/simple_interfaces/package.zsh'
+[0.767s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/abdelghafor/ros2_ws/install/simple_interfaces/share/colcon-core/packages/simple_interfaces)
+[0.767s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/abdelghafor/ros2_ws/src/simple_params' with build type 'ament_python'
+[0.767s] Level 1:colcon.colcon_core.shell:create_environment_hook('simple_params', 'ament_prefix_path')
+[0.767s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/simple_params/share/simple_params/hook/ament_prefix_path.ps1'
+[0.768s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abdelghafor/ros2_ws/install/simple_params/share/simple_params/hook/ament_prefix_path.dsv'
+[0.768s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/simple_params/share/simple_params/hook/ament_prefix_path.sh'
+[0.768s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.768s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.911s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/abdelghafor/ros2_ws/src/robot_actions'
+[0.911s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.911s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.916s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/abdelghafor/ros2_ws/build/my_first_package': PYTHONPATH=/home/abdelghafor/ros2_ws/build/my_first_package/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abdelghafor/ros2_ws/install/my_first_package/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/abdelghafor/ros2_ws/build/my_first_package/build --no-deps symlink_data
+[0.916s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/abdelghafor/ros2_ws/build/chair_navigation': PYTHONPATH=/home/abdelghafor/ros2_ws/build/chair_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abdelghafor/ros2_ws/install/chair_navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/abdelghafor/ros2_ws/build/chair_navigation/build --no-deps symlink_data
+[0.918s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/abdelghafor/ros2_ws/build/smart_wheelchair_navigation': PYTHONPATH=/home/abdelghafor/ros2_ws/build/smart_wheelchair_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/abdelghafor/ros2_ws/build/smart_wheelchair_navigation/build --no-deps symlink_data
+[1.055s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/abdelghafor/ros2_ws/src/simple_params'
+[1.055s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.055s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.156s] Level 1:colcon.colcon_core.shell:create_environment_hook('chair_navigation', 'pythonpath_develop')
+[1.156s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/build/chair_navigation/share/chair_navigation/hook/pythonpath_develop.ps1'
+[1.156s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/abdelghafor/ros2_ws/build/chair_navigation' returned '0': PYTHONPATH=/home/abdelghafor/ros2_ws/build/chair_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abdelghafor/ros2_ws/install/chair_navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/abdelghafor/ros2_ws/build/chair_navigation/build --no-deps symlink_data
+[1.157s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abdelghafor/ros2_ws/build/chair_navigation/share/chair_navigation/hook/pythonpath_develop.dsv'
+[1.157s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/build/chair_navigation/share/chair_navigation/hook/pythonpath_develop.sh'
+[1.157s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/chair_navigation' for CMake module files
+[1.158s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/chair_navigation' for CMake config files
+[1.158s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/chair_navigation/lib'
+[1.158s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/chair_navigation/bin'
+[1.158s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/chair_navigation/lib/pkgconfig/chair_navigation.pc'
+[1.158s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/chair_navigation/lib/python3.10/site-packages'
+[1.158s] Level 1:colcon.colcon_core.shell:create_environment_hook('chair_navigation', 'pythonpath')
+[1.158s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/chair_navigation/share/chair_navigation/hook/pythonpath.ps1'
+[1.159s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abdelghafor/ros2_ws/install/chair_navigation/share/chair_navigation/hook/pythonpath.dsv'
+[1.159s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/chair_navigation/share/chair_navigation/hook/pythonpath.sh'
+[1.159s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/chair_navigation/bin'
+[1.159s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(chair_navigation)
+[1.160s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/chair_navigation/share/chair_navigation/package.ps1'
+[1.160s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/abdelghafor/ros2_ws/install/chair_navigation/share/chair_navigation/package.dsv'
+[1.160s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/chair_navigation/share/chair_navigation/package.sh'
+[1.160s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/chair_navigation/share/chair_navigation/package.bash'
+[1.161s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/chair_navigation/share/chair_navigation/package.zsh'
+[1.161s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/abdelghafor/ros2_ws/install/chair_navigation/share/colcon-core/packages/chair_navigation)
+[1.162s] Level 1:colcon.colcon_core.shell:create_environment_hook('smart_wheelchair_navigation', 'pythonpath_develop')
+[1.162s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/build/smart_wheelchair_navigation/share/smart_wheelchair_navigation/hook/pythonpath_develop.ps1'
+[1.163s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abdelghafor/ros2_ws/build/smart_wheelchair_navigation/share/smart_wheelchair_navigation/hook/pythonpath_develop.dsv'
+[1.163s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/abdelghafor/ros2_ws/build/smart_wheelchair_navigation' returned '0': PYTHONPATH=/home/abdelghafor/ros2_ws/build/smart_wheelchair_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/abdelghafor/ros2_ws/build/smart_wheelchair_navigation/build --no-deps symlink_data
+[1.163s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/build/smart_wheelchair_navigation/share/smart_wheelchair_navigation/hook/pythonpath_develop.sh'
+[1.163s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation' for CMake module files
+[1.164s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation' for CMake config files
+[1.164s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation/lib'
+[1.164s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation/bin'
+[1.164s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation/lib/pkgconfig/smart_wheelchair_navigation.pc'
+[1.164s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation/lib/python3.10/site-packages'
+[1.164s] Level 1:colcon.colcon_core.shell:create_environment_hook('smart_wheelchair_navigation', 'pythonpath')
+[1.164s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation/share/smart_wheelchair_navigation/hook/pythonpath.ps1'
+[1.164s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation/share/smart_wheelchair_navigation/hook/pythonpath.dsv'
+[1.165s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation/share/smart_wheelchair_navigation/hook/pythonpath.sh'
+[1.165s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation/bin'
+[1.165s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(smart_wheelchair_navigation)
+[1.165s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation/share/smart_wheelchair_navigation/package.ps1'
+[1.166s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation/share/smart_wheelchair_navigation/package.dsv'
+[1.166s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation/share/smart_wheelchair_navigation/package.sh'
+[1.166s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation/share/smart_wheelchair_navigation/package.bash'
+[1.166s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation/share/smart_wheelchair_navigation/package.zsh'
+[1.166s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation/share/colcon-core/packages/smart_wheelchair_navigation)
+[1.167s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_first_package', 'pythonpath_develop')
+[1.167s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/build/my_first_package/share/my_first_package/hook/pythonpath_develop.ps1'
+[1.168s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/abdelghafor/ros2_ws/build/my_first_package' returned '0': PYTHONPATH=/home/abdelghafor/ros2_ws/build/my_first_package/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abdelghafor/ros2_ws/install/my_first_package/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/abdelghafor/ros2_ws/build/my_first_package/build --no-deps symlink_data
+[1.168s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abdelghafor/ros2_ws/build/my_first_package/share/my_first_package/hook/pythonpath_develop.dsv'
+[1.168s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/build/my_first_package/share/my_first_package/hook/pythonpath_develop.sh'
+[1.168s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/my_first_package' for CMake module files
+[1.168s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/my_first_package' for CMake config files
+[1.169s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/my_first_package/lib'
+[1.169s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/my_first_package/bin'
+[1.169s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/my_first_package/lib/pkgconfig/my_first_package.pc'
+[1.169s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/my_first_package/lib/python3.10/site-packages'
+[1.169s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_first_package', 'pythonpath')
+[1.169s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/my_first_package/share/my_first_package/hook/pythonpath.ps1'
+[1.169s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abdelghafor/ros2_ws/install/my_first_package/share/my_first_package/hook/pythonpath.dsv'
+[1.170s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/my_first_package/share/my_first_package/hook/pythonpath.sh'
+[1.170s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/my_first_package/bin'
+[1.170s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_first_package)
+[1.170s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/my_first_package/share/my_first_package/package.ps1'
+[1.170s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/abdelghafor/ros2_ws/install/my_first_package/share/my_first_package/package.dsv'
+[1.171s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/my_first_package/share/my_first_package/package.sh'
+[1.171s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/my_first_package/share/my_first_package/package.bash'
+[1.171s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/my_first_package/share/my_first_package/package.zsh'
+[1.172s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/abdelghafor/ros2_ws/install/my_first_package/share/colcon-core/packages/my_first_package)
+[1.242s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/abdelghafor/ros2_ws/build/simple_params': CMAKE_PREFIX_PATH=/home/abdelghafor/ros2_ws/install/simple_interfaces:/home/abdelghafor/ros2_ws/install/smart_wheelchair_description:/home/abdelghafor/ros2_ws/install/robotics_sim_project:/home/abdelghafor/ros2_ws/install/robotic_chair_description:/home/abdelghafor/ros2_ws/install/custom_interfaces PYTHONPATH=/home/abdelghafor/ros2_ws/build/simple_params/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abdelghafor/ros2_ws/install/simple_params/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/abdelghafor/ros2_ws/build/simple_params/build --no-deps symlink_data
+[1.242s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/abdelghafor/ros2_ws/build/robot_actions': CMAKE_PREFIX_PATH=/home/abdelghafor/ros2_ws/install/custom_interfaces:/home/abdelghafor/ros2_ws/install/smart_wheelchair_description:/home/abdelghafor/ros2_ws/install/simple_interfaces:/home/abdelghafor/ros2_ws/install/robotics_sim_project:/home/abdelghafor/ros2_ws/install/robotic_chair_description PYTHONPATH=/home/abdelghafor/ros2_ws/build/robot_actions/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abdelghafor/ros2_ws/install/robot_actions/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/abdelghafor/ros2_ws/build/robot_actions/build --no-deps symlink_data
+[1.478s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_actions', 'pythonpath_develop')
+[1.478s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/build/robot_actions/share/robot_actions/hook/pythonpath_develop.ps1'
+[1.478s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/abdelghafor/ros2_ws/build/robot_actions' returned '0': CMAKE_PREFIX_PATH=/home/abdelghafor/ros2_ws/install/custom_interfaces:/home/abdelghafor/ros2_ws/install/smart_wheelchair_description:/home/abdelghafor/ros2_ws/install/simple_interfaces:/home/abdelghafor/ros2_ws/install/robotics_sim_project:/home/abdelghafor/ros2_ws/install/robotic_chair_description PYTHONPATH=/home/abdelghafor/ros2_ws/build/robot_actions/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abdelghafor/ros2_ws/install/robot_actions/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/abdelghafor/ros2_ws/build/robot_actions/build --no-deps symlink_data
+[1.479s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abdelghafor/ros2_ws/build/robot_actions/share/robot_actions/hook/pythonpath_develop.dsv'
+[1.480s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/build/robot_actions/share/robot_actions/hook/pythonpath_develop.sh'
+[1.480s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/robot_actions' for CMake module files
+[1.480s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/robot_actions' for CMake config files
+[1.481s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/robot_actions/lib'
+[1.481s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/robot_actions/bin'
+[1.481s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/robot_actions/lib/pkgconfig/robot_actions.pc'
+[1.481s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/robot_actions/lib/python3.10/site-packages'
+[1.481s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_actions', 'pythonpath')
+[1.481s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/robot_actions/share/robot_actions/hook/pythonpath.ps1'
+[1.481s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abdelghafor/ros2_ws/install/robot_actions/share/robot_actions/hook/pythonpath.dsv'
+[1.482s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/robot_actions/share/robot_actions/hook/pythonpath.sh'
+[1.482s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/robot_actions/bin'
+[1.482s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_actions)
+[1.482s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/robot_actions/share/robot_actions/package.ps1'
+[1.483s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/abdelghafor/ros2_ws/install/robot_actions/share/robot_actions/package.dsv'
+[1.483s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/robot_actions/share/robot_actions/package.sh'
+[1.484s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/robot_actions/share/robot_actions/package.bash'
+[1.484s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/robot_actions/share/robot_actions/package.zsh'
+[1.485s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/abdelghafor/ros2_ws/install/robot_actions/share/colcon-core/packages/robot_actions)
+[1.485s] Level 1:colcon.colcon_core.shell:create_environment_hook('simple_params', 'pythonpath_develop')
+[1.485s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/build/simple_params/share/simple_params/hook/pythonpath_develop.ps1'
+[1.486s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/abdelghafor/ros2_ws/build/simple_params' returned '0': CMAKE_PREFIX_PATH=/home/abdelghafor/ros2_ws/install/simple_interfaces:/home/abdelghafor/ros2_ws/install/smart_wheelchair_description:/home/abdelghafor/ros2_ws/install/robotics_sim_project:/home/abdelghafor/ros2_ws/install/robotic_chair_description:/home/abdelghafor/ros2_ws/install/custom_interfaces PYTHONPATH=/home/abdelghafor/ros2_ws/build/simple_params/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abdelghafor/ros2_ws/install/simple_params/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/abdelghafor/ros2_ws/build/simple_params/build --no-deps symlink_data
+[1.486s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abdelghafor/ros2_ws/build/simple_params/share/simple_params/hook/pythonpath_develop.dsv'
+[1.486s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/build/simple_params/share/simple_params/hook/pythonpath_develop.sh'
+[1.487s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/simple_params' for CMake module files
+[1.487s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/simple_params' for CMake config files
+[1.487s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/simple_params/lib'
+[1.487s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/simple_params/bin'
+[1.487s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/simple_params/lib/pkgconfig/simple_params.pc'
+[1.487s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/simple_params/lib/python3.10/site-packages'
+[1.487s] Level 1:colcon.colcon_core.shell:create_environment_hook('simple_params', 'pythonpath')
+[1.488s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/simple_params/share/simple_params/hook/pythonpath.ps1'
+[1.488s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abdelghafor/ros2_ws/install/simple_params/share/simple_params/hook/pythonpath.dsv'
+[1.488s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abdelghafor/ros2_ws/install/simple_params/share/simple_params/hook/pythonpath.sh'
+[1.489s] Level 1:colcon.colcon_core.environment:checking '/home/abdelghafor/ros2_ws/install/simple_params/bin'
+[1.489s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(simple_params)
+[1.489s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/simple_params/share/simple_params/package.ps1'
+[1.489s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/abdelghafor/ros2_ws/install/simple_params/share/simple_params/package.dsv'
+[1.489s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/simple_params/share/simple_params/package.sh'
+[1.490s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/simple_params/share/simple_params/package.bash'
+[1.490s] INFO:colcon.colcon_core.shell:Creating package script '/home/abdelghafor/ros2_ws/install/simple_params/share/simple_params/package.zsh'
+[1.490s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/abdelghafor/ros2_ws/install/simple_params/share/colcon-core/packages/simple_params)
+[1.490s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[1.491s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[1.491s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[1.491s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[1.494s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[1.494s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[1.495s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[1.502s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[1.502s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/abdelghafor/ros2_ws/install/local_setup.ps1'
+[1.503s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/abdelghafor/ros2_ws/install/_local_setup_util_ps1.py'
+[1.503s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/abdelghafor/ros2_ws/install/setup.ps1'
+[1.504s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/abdelghafor/ros2_ws/install/local_setup.sh'
+[1.505s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/abdelghafor/ros2_ws/install/_local_setup_util_sh.py'
+[1.505s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/abdelghafor/ros2_ws/install/setup.sh'
+[1.506s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/abdelghafor/ros2_ws/install/local_setup.bash'
+[1.506s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/abdelghafor/ros2_ws/install/setup.bash'
+[1.507s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/abdelghafor/ros2_ws/install/local_setup.zsh'
+[1.507s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/abdelghafor/ros2_ws/install/setup.zsh'

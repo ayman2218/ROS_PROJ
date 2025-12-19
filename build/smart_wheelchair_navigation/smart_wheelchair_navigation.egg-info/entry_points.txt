@@ -1,0 +1,3 @@
+[console_scripts]
+avoid_obstacles = smart_wheelchair_navigation.avoid_obstacles:main
+

@@ -1,0 +1,1 @@
+/home/abdelghafor/ros2_ws/build/smart_wheelchair_description/ament_cmake_environment_hooks/local_setup.bash

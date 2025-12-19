@@ -1,0 +1,15 @@
+/home/abdelghafor/ros2_ws/install/custom_interfaces/share/ament_index/resource_index/package_run_dependencies/custom_interfaces
+/home/abdelghafor/ros2_ws/install/custom_interfaces/share/ament_index/resource_index/parent_prefix_path/custom_interfaces
+/home/abdelghafor/ros2_ws/install/custom_interfaces/share/custom_interfaces/environment/ament_prefix_path.sh
+/home/abdelghafor/ros2_ws/install/custom_interfaces/share/custom_interfaces/environment/ament_prefix_path.dsv
+/home/abdelghafor/ros2_ws/install/custom_interfaces/share/custom_interfaces/environment/path.sh
+/home/abdelghafor/ros2_ws/install/custom_interfaces/share/custom_interfaces/environment/path.dsv
+/home/abdelghafor/ros2_ws/install/custom_interfaces/share/custom_interfaces/local_setup.bash
+/home/abdelghafor/ros2_ws/install/custom_interfaces/share/custom_interfaces/local_setup.sh
+/home/abdelghafor/ros2_ws/install/custom_interfaces/share/custom_interfaces/local_setup.zsh
+/home/abdelghafor/ros2_ws/install/custom_interfaces/share/custom_interfaces/local_setup.dsv
+/home/abdelghafor/ros2_ws/install/custom_interfaces/share/custom_interfaces/package.dsv
+/home/abdelghafor/ros2_ws/install/custom_interfaces/share/ament_index/resource_index/packages/custom_interfaces
+/home/abdelghafor/ros2_ws/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfacesConfig.cmake
+/home/abdelghafor/ros2_ws/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfacesConfig-version.cmake
+/home/abdelghafor/ros2_ws/install/custom_interfaces/share/custom_interfaces/package.xml

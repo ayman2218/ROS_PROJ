@@ -1,0 +1,1 @@
+/home/abdelghafor/ros2_ws/src/robotics_sim_project/launch/gazebo_simple_arm.launch.py

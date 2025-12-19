@@ -1,0 +1,9 @@
+source;share/chair_navigation/hook/pythonpath.ps1
+source;share/chair_navigation/hook/pythonpath.dsv
+source;share/chair_navigation/hook/pythonpath.sh
+source;share/chair_navigation/hook/ament_prefix_path.ps1
+source;share/chair_navigation/hook/ament_prefix_path.dsv
+source;share/chair_navigation/hook/ament_prefix_path.sh
+source;../../build/chair_navigation/share/chair_navigation/hook/pythonpath_develop.ps1
+source;../../build/chair_navigation/share/chair_navigation/hook/pythonpath_develop.dsv
+source;../../build/chair_navigation/share/chair_navigation/hook/pythonpath_develop.sh

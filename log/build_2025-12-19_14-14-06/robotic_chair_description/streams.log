@@ -1,0 +1,46 @@
+[0.353s] Invoking command in '/home/abdelghafor/ros2_ws/build/robotic_chair_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abdelghafor/ros2_ws/install/simple_params:/home/abdelghafor/ros2_ws/install/robot_actions:/home/abdelghafor/ros2_ws/install/my_first_package:/opt/ros/humble /usr/bin/cmake /home/abdelghafor/ros2_ws/src/robotic_chair_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/abdelghafor/ros2_ws/install/robotic_chair_description
+[0.403s] -- The C compiler identification is GNU 11.4.0
+[0.452s] -- The CXX compiler identification is GNU 11.4.0
+[0.460s] -- Detecting C compiler ABI info
+[0.519s] -- Detecting C compiler ABI info - done
+[0.523s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.524s] -- Detecting C compile features
+[0.524s] -- Detecting C compile features - done
+[0.526s] -- Detecting CXX compiler ABI info
+[0.602s] -- Detecting CXX compiler ABI info - done
+[0.607s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.607s] -- Detecting CXX compile features
+[0.607s] -- Detecting CXX compile features - done
+[0.608s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.733s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.781s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.857s] -- Configuring done
+[0.858s] -- Generating done
+[0.860s] -- Build files have been written to: /home/abdelghafor/ros2_ws/build/robotic_chair_description
+[0.972s] Invoked command in '/home/abdelghafor/ros2_ws/build/robotic_chair_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abdelghafor/ros2_ws/install/simple_params:/home/abdelghafor/ros2_ws/install/robot_actions:/home/abdelghafor/ros2_ws/install/my_first_package:/opt/ros/humble /usr/bin/cmake /home/abdelghafor/ros2_ws/src/robotic_chair_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/abdelghafor/ros2_ws/install/robotic_chair_description
+[0.973s] Invoking command in '/home/abdelghafor/ros2_ws/build/robotic_chair_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abdelghafor/ros2_ws/install/simple_params:/home/abdelghafor/ros2_ws/install/robot_actions:/home/abdelghafor/ros2_ws/install/my_first_package:/opt/ros/humble /usr/bin/cmake --build /home/abdelghafor/ros2_ws/build/robotic_chair_description -- -j16 -l16
+[1.020s] Invoked command in '/home/abdelghafor/ros2_ws/build/robotic_chair_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abdelghafor/ros2_ws/install/simple_params:/home/abdelghafor/ros2_ws/install/robot_actions:/home/abdelghafor/ros2_ws/install/my_first_package:/opt/ros/humble /usr/bin/cmake --build /home/abdelghafor/ros2_ws/build/robotic_chair_description -- -j16 -l16
+[1.021s] Invoking command in '/home/abdelghafor/ros2_ws/build/robotic_chair_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abdelghafor/ros2_ws/install/simple_params:/home/abdelghafor/ros2_ws/install/robot_actions:/home/abdelghafor/ros2_ws/install/my_first_package:/opt/ros/humble /usr/bin/cmake --install /home/abdelghafor/ros2_ws/build/robotic_chair_description
+[1.027s] -- Install configuration: ""
+[1.028s] -- Execute custom install script
+[1.028s] -- Symlinking: /home/abdelghafor/ros2_ws/install/robotic_chair_description/share/ament_index/resource_index/package_run_dependencies/robotic_chair_description
+[1.037s] -- Symlinking: /home/abdelghafor/ros2_ws/install/robotic_chair_description/share/ament_index/resource_index/parent_prefix_path/robotic_chair_description
+[1.046s] -- Symlinking: /home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/environment/ament_prefix_path.sh
+[1.054s] -- Symlinking: /home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/environment/ament_prefix_path.dsv
+[1.064s] -- Symlinking: /home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/environment/path.sh
+[1.071s] -- Symlinking: /home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/environment/path.dsv
+[1.079s] -- Symlinking: /home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/local_setup.bash
+[1.089s] -- Symlinking: /home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/local_setup.sh
+[1.098s] -- Symlinking: /home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/local_setup.zsh
+[1.108s] -- Symlinking: /home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/local_setup.dsv
+[1.120s] -- Symlinking: /home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/package.dsv
+[1.126s] -- Symlinking: /home/abdelghafor/ros2_ws/install/robotic_chair_description/share/ament_index/resource_index/packages/robotic_chair_description
+[1.132s] -- Symlinking: /home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/cmake/robotic_chair_descriptionConfig.cmake
+[1.143s] -- Symlinking: /home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/cmake/robotic_chair_descriptionConfig-version.cmake
+[1.152s] -- Symlinking: /home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/package.xml
+[1.158s] -- Installing: /home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/urdf
+[1.158s] -- Installing: /home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/urdf/chair.urdf
+[1.159s] -- Installing: /home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/launch
+[1.159s] -- Installing: /home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/launch/robot_with_avoidance.launch.py
+[1.159s] -- Installing: /home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/launch/sim.launch.py
+[1.160s] Invoked command in '/home/abdelghafor/ros2_ws/build/robotic_chair_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abdelghafor/ros2_ws/install/simple_params:/home/abdelghafor/ros2_ws/install/robot_actions:/home/abdelghafor/ros2_ws/install/my_first_package:/opt/ros/humble /usr/bin/cmake --install /home/abdelghafor/ros2_ws/build/robotic_chair_description

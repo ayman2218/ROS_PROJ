@@ -1,0 +1,23 @@
+running develop
+running egg_info
+creating robot_actions.egg-info
+writing robot_actions.egg-info/PKG-INFO
+writing dependency_links to robot_actions.egg-info/dependency_links.txt
+writing entry points to robot_actions.egg-info/entry_points.txt
+writing requirements to robot_actions.egg-info/requires.txt
+writing top-level names to robot_actions.egg-info/top_level.txt
+writing manifest file 'robot_actions.egg-info/SOURCES.txt'
+reading manifest file 'robot_actions.egg-info/SOURCES.txt'
+writing manifest file 'robot_actions.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/abdelghafor/ros2_ws/install/robot_actions/lib/python3.10/site-packages/robot-actions.egg-link (link to .)
+Installing battery_charger script to /home/abdelghafor/ros2_ws/install/robot_actions/lib/robot_actions
+Installing battery_client script to /home/abdelghafor/ros2_ws/install/robot_actions/lib/robot_actions
+
+Installed /home/abdelghafor/ros2_ws/build/robot_actions
+running symlink_data
+creating /home/abdelghafor/ros2_ws/install/robot_actions/share/ament_index
+creating /home/abdelghafor/ros2_ws/install/robot_actions/share/ament_index/resource_index
+creating /home/abdelghafor/ros2_ws/install/robot_actions/share/ament_index/resource_index/packages
+symbolically linking /home/abdelghafor/ros2_ws/build/robot_actions/resource/robot_actions -> /home/abdelghafor/ros2_ws/install/robot_actions/share/ament_index/resource_index/packages
+symbolically linking /home/abdelghafor/ros2_ws/build/robot_actions/package.xml -> /home/abdelghafor/ros2_ws/install/robot_actions/share/robot_actions

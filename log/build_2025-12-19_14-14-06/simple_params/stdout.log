@@ -1,0 +1,22 @@
+running develop
+running egg_info
+creating simple_params.egg-info
+writing simple_params.egg-info/PKG-INFO
+writing dependency_links to simple_params.egg-info/dependency_links.txt
+writing entry points to simple_params.egg-info/entry_points.txt
+writing requirements to simple_params.egg-info/requires.txt
+writing top-level names to simple_params.egg-info/top_level.txt
+writing manifest file 'simple_params.egg-info/SOURCES.txt'
+reading manifest file 'simple_params.egg-info/SOURCES.txt'
+writing manifest file 'simple_params.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/abdelghafor/ros2_ws/install/simple_params/lib/python3.10/site-packages/simple-params.egg-link (link to .)
+Installing temp_publisher script to /home/abdelghafor/ros2_ws/install/simple_params/lib/simple_params
+
+Installed /home/abdelghafor/ros2_ws/build/simple_params
+running symlink_data
+creating /home/abdelghafor/ros2_ws/install/simple_params/share/ament_index
+creating /home/abdelghafor/ros2_ws/install/simple_params/share/ament_index/resource_index
+creating /home/abdelghafor/ros2_ws/install/simple_params/share/ament_index/resource_index/packages
+symbolically linking /home/abdelghafor/ros2_ws/build/simple_params/resource/simple_params -> /home/abdelghafor/ros2_ws/install/simple_params/share/ament_index/resource_index/packages
+symbolically linking /home/abdelghafor/ros2_ws/build/simple_params/package.xml -> /home/abdelghafor/ros2_ws/install/simple_params/share/simple_params

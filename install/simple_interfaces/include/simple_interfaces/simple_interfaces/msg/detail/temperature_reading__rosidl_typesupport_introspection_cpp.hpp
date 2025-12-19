@@ -1,0 +1,1 @@
+/home/abdelghafor/ros2_ws/build/simple_interfaces/rosidl_typesupport_introspection_cpp/simple_interfaces/msg/detail/temperature_reading__rosidl_typesupport_introspection_cpp.hpp

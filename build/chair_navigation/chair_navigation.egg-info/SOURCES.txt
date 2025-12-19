@@ -1,0 +1,12 @@
+package.xml
+setup.cfg
+setup.py
+chair_navigation/__init__.py
+chair_navigation.egg-info/PKG-INFO
+chair_navigation.egg-info/SOURCES.txt
+chair_navigation.egg-info/dependency_links.txt
+chair_navigation.egg-info/entry_points.txt
+chair_navigation.egg-info/requires.txt
+chair_navigation.egg-info/top_level.txt
+chair_navigation.egg-info/zip-safe
+resource/chair_navigation

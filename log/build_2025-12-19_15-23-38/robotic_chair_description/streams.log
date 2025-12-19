@@ -1,0 +1,25 @@
+[0.158s] Invoking command in '/home/abdelghafor/ros2_ws/build/robotic_chair_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation:/home/abdelghafor/ros2_ws/install/simple_params:/home/abdelghafor/ros2_ws/install/robot_actions:/home/abdelghafor/ros2_ws/install/my_first_package:/home/abdelghafor/ros2_ws/install/chair_navigation:/opt/ros/humble /usr/bin/cmake --build /home/abdelghafor/ros2_ws/build/robotic_chair_description -- -j16 -l16
+[0.181s] Invoked command in '/home/abdelghafor/ros2_ws/build/robotic_chair_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation:/home/abdelghafor/ros2_ws/install/simple_params:/home/abdelghafor/ros2_ws/install/robot_actions:/home/abdelghafor/ros2_ws/install/my_first_package:/home/abdelghafor/ros2_ws/install/chair_navigation:/opt/ros/humble /usr/bin/cmake --build /home/abdelghafor/ros2_ws/build/robotic_chair_description -- -j16 -l16
+[0.183s] Invoking command in '/home/abdelghafor/ros2_ws/build/robotic_chair_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation:/home/abdelghafor/ros2_ws/install/simple_params:/home/abdelghafor/ros2_ws/install/robot_actions:/home/abdelghafor/ros2_ws/install/my_first_package:/home/abdelghafor/ros2_ws/install/chair_navigation:/opt/ros/humble /usr/bin/cmake --install /home/abdelghafor/ros2_ws/build/robotic_chair_description
+[0.187s] -- Install configuration: ""
+[0.187s] -- Execute custom install script
+[0.187s] -- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/robotic_chair_description/share/ament_index/resource_index/package_run_dependencies/robotic_chair_description
+[0.187s] -- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/robotic_chair_description/share/ament_index/resource_index/parent_prefix_path/robotic_chair_description
+[0.188s] -- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/environment/ament_prefix_path.sh
+[0.188s] -- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/environment/ament_prefix_path.dsv
+[0.188s] -- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/environment/path.sh
+[0.188s] -- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/environment/path.dsv
+[0.188s] -- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/local_setup.bash
+[0.189s] -- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/local_setup.sh
+[0.189s] -- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/local_setup.zsh
+[0.189s] -- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/local_setup.dsv
+[0.189s] -- Symlinking: /home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/package.dsv
+[0.194s] -- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/robotic_chair_description/share/ament_index/resource_index/packages/robotic_chair_description
+[0.194s] -- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/cmake/robotic_chair_descriptionConfig.cmake
+[0.194s] -- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/cmake/robotic_chair_descriptionConfig-version.cmake
+[0.195s] -- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/package.xml
+[0.195s] -- Up-to-date: /home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/urdf
+[0.195s] -- Installing: /home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/urdf/chair.urdf
+[0.195s] -- Up-to-date: /home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/launch
+[0.195s] -- Up-to-date: /home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/launch/sim.launch.py
+[0.206s] Invoked command in '/home/abdelghafor/ros2_ws/build/robotic_chair_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation:/home/abdelghafor/ros2_ws/install/simple_params:/home/abdelghafor/ros2_ws/install/robot_actions:/home/abdelghafor/ros2_ws/install/my_first_package:/home/abdelghafor/ros2_ws/install/chair_navigation:/opt/ros/humble /usr/bin/cmake --install /home/abdelghafor/ros2_ws/build/robotic_chair_description

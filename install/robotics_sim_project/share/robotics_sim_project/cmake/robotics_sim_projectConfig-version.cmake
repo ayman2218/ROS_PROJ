@@ -1,0 +1,1 @@
+/home/abdelghafor/ros2_ws/build/robotics_sim_project/ament_cmake_core/robotics_sim_projectConfig-version.cmake

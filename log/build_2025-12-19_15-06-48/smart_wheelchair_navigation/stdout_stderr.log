@@ -1,0 +1,15 @@
+running develop
+running egg_info
+writing smart_wheelchair_navigation.egg-info/PKG-INFO
+writing dependency_links to smart_wheelchair_navigation.egg-info/dependency_links.txt
+writing entry points to smart_wheelchair_navigation.egg-info/entry_points.txt
+writing requirements to smart_wheelchair_navigation.egg-info/requires.txt
+writing top-level names to smart_wheelchair_navigation.egg-info/top_level.txt
+reading manifest file 'smart_wheelchair_navigation.egg-info/SOURCES.txt'
+writing manifest file 'smart_wheelchair_navigation.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation/lib/python3.10/site-packages/smart-wheelchair-navigation.egg-link (link to .)
+Installing avoid_obstacles script to /home/abdelghafor/ros2_ws/install/smart_wheelchair_navigation/lib/smart_wheelchair_navigation
+
+Installed /home/abdelghafor/ros2_ws/build/smart_wheelchair_navigation
+running symlink_data

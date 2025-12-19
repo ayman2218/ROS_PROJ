@@ -1,0 +1,25 @@
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/robotics_sim_project/share/robotics_sim_project//launch/gazebo_simple_arm.launch.py
+-- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/robotics_sim_project/share/robotics_sim_project//launch/rviz_display.launch.py
+-- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/robotics_sim_project/share/robotics_sim_project//urdf/common/gazebo_materials.xacro
+-- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/robotics_sim_project/share/robotics_sim_project//urdf/common/inertias.xacro
+-- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/robotics_sim_project/share/robotics_sim_project//urdf/common/materials.xacro
+-- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/robotics_sim_project/share/robotics_sim_project//urdf/common/properties.xacro
+-- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/robotics_sim_project/share/robotics_sim_project//urdf/simple_arm.urdf
+-- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/robotics_sim_project/share/robotics_sim_project//urdf/simple_arm.urdf.xacro
+-- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/robotics_sim_project/share/ament_index/resource_index/package_run_dependencies/robotics_sim_project
+-- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/robotics_sim_project/share/ament_index/resource_index/parent_prefix_path/robotics_sim_project
+-- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/robotics_sim_project/share/robotics_sim_project/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/robotics_sim_project/share/robotics_sim_project/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/robotics_sim_project/share/robotics_sim_project/environment/path.sh
+-- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/robotics_sim_project/share/robotics_sim_project/environment/path.dsv
+-- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/robotics_sim_project/share/robotics_sim_project/local_setup.bash
+-- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/robotics_sim_project/share/robotics_sim_project/local_setup.sh
+-- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/robotics_sim_project/share/robotics_sim_project/local_setup.zsh
+-- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/robotics_sim_project/share/robotics_sim_project/local_setup.dsv
+-- Symlinking: /home/abdelghafor/ros2_ws/install/robotics_sim_project/share/robotics_sim_project/package.dsv
+-- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/robotics_sim_project/share/ament_index/resource_index/packages/robotics_sim_project
+-- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/robotics_sim_project/share/robotics_sim_project/cmake/robotics_sim_projectConfig.cmake
+-- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/robotics_sim_project/share/robotics_sim_project/cmake/robotics_sim_projectConfig-version.cmake
+-- Up-to-date symlink: /home/abdelghafor/ros2_ws/install/robotics_sim_project/share/robotics_sim_project/package.xml

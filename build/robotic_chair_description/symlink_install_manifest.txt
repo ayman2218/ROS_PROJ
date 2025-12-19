@@ -1,0 +1,15 @@
+/home/abdelghafor/ros2_ws/install/robotic_chair_description/share/ament_index/resource_index/package_run_dependencies/robotic_chair_description
+/home/abdelghafor/ros2_ws/install/robotic_chair_description/share/ament_index/resource_index/parent_prefix_path/robotic_chair_description
+/home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/environment/ament_prefix_path.sh
+/home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/environment/ament_prefix_path.dsv
+/home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/environment/path.sh
+/home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/environment/path.dsv
+/home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/local_setup.bash
+/home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/local_setup.sh
+/home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/local_setup.zsh
+/home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/local_setup.dsv
+/home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/package.dsv
+/home/abdelghafor/ros2_ws/install/robotic_chair_description/share/ament_index/resource_index/packages/robotic_chair_description
+/home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/cmake/robotic_chair_descriptionConfig.cmake
+/home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/cmake/robotic_chair_descriptionConfig-version.cmake
+/home/abdelghafor/ros2_ws/install/robotic_chair_description/share/robotic_chair_description/package.xml

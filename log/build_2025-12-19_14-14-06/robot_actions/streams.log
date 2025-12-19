@@ -1,0 +1,25 @@
+[0.450s] Invoking command in '/home/abdelghafor/ros2_ws/build/robot_actions': CMAKE_PREFIX_PATH=/home/abdelghafor/ros2_ws/install/custom_interfaces:/home/abdelghafor/ros2_ws/install/simple_interfaces:/home/abdelghafor/ros2_ws/install/robotics_sim_project:/home/abdelghafor/ros2_ws/install/robotic_chair_description PYTHONPATH=/home/abdelghafor/ros2_ws/build/robot_actions/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abdelghafor/ros2_ws/install/robot_actions/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/abdelghafor/ros2_ws/build/robot_actions/build --no-deps symlink_data
+[0.621s] running develop
+[0.712s] running egg_info
+[0.713s] creating robot_actions.egg-info
+[0.713s] writing robot_actions.egg-info/PKG-INFO
+[0.713s] writing dependency_links to robot_actions.egg-info/dependency_links.txt
+[0.713s] writing entry points to robot_actions.egg-info/entry_points.txt
+[0.713s] writing requirements to robot_actions.egg-info/requires.txt
+[0.713s] writing top-level names to robot_actions.egg-info/top_level.txt
+[0.714s] writing manifest file 'robot_actions.egg-info/SOURCES.txt'
+[0.716s] reading manifest file 'robot_actions.egg-info/SOURCES.txt'
+[0.716s] writing manifest file 'robot_actions.egg-info/SOURCES.txt'
+[0.718s] running build_ext
+[0.718s] Creating /home/abdelghafor/ros2_ws/install/robot_actions/lib/python3.10/site-packages/robot-actions.egg-link (link to .)
+[0.719s] Installing battery_charger script to /home/abdelghafor/ros2_ws/install/robot_actions/lib/robot_actions
+[0.719s] Installing battery_client script to /home/abdelghafor/ros2_ws/install/robot_actions/lib/robot_actions
+[0.719s] 
+[0.719s] Installed /home/abdelghafor/ros2_ws/build/robot_actions
+[0.719s] running symlink_data
+[0.720s] creating /home/abdelghafor/ros2_ws/install/robot_actions/share/ament_index
+[0.720s] creating /home/abdelghafor/ros2_ws/install/robot_actions/share/ament_index/resource_index
+[0.720s] creating /home/abdelghafor/ros2_ws/install/robot_actions/share/ament_index/resource_index/packages
+[0.720s] symbolically linking /home/abdelghafor/ros2_ws/build/robot_actions/resource/robot_actions -> /home/abdelghafor/ros2_ws/install/robot_actions/share/ament_index/resource_index/packages
+[0.720s] symbolically linking /home/abdelghafor/ros2_ws/build/robot_actions/package.xml -> /home/abdelghafor/ros2_ws/install/robot_actions/share/robot_actions
+[0.753s] Invoked command in '/home/abdelghafor/ros2_ws/build/robot_actions' returned '0': CMAKE_PREFIX_PATH=/home/abdelghafor/ros2_ws/install/custom_interfaces:/home/abdelghafor/ros2_ws/install/simple_interfaces:/home/abdelghafor/ros2_ws/install/robotics_sim_project:/home/abdelghafor/ros2_ws/install/robotic_chair_description PYTHONPATH=/home/abdelghafor/ros2_ws/build/robot_actions/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abdelghafor/ros2_ws/install/robot_actions/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/abdelghafor/ros2_ws/build/robot_actions/build --no-deps symlink_data

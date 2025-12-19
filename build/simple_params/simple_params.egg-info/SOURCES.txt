@@ -1,0 +1,13 @@
+package.xml
+setup.cfg
+setup.py
+resource/simple_params
+simple_params/__init__.py
+simple_params/temp_publisher.py
+simple_params.egg-info/PKG-INFO
+simple_params.egg-info/SOURCES.txt
+simple_params.egg-info/dependency_links.txt
+simple_params.egg-info/entry_points.txt
+simple_params.egg-info/requires.txt
+simple_params.egg-info/top_level.txt
+simple_params.egg-info/zip-safe
